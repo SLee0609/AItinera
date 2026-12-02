@@ -76,8 +76,12 @@ export default function LandingPage() {
       {/* Centered in the space below the header; the extra bottom padding (the header's height) puts it
           at the center of the whole screen. */}
       <main className="mx-auto grid w-full max-w-6xl flex-1 grid-cols-[minmax(0,1fr)] content-center justify-items-center gap-5 px-4 pt-12 pb-28 text-center sm:px-10">
-        <h1 className="max-w-[860px] font-display text-4xl leading-[1.06] font-bold tracking-[-0.03em] text-balance sm:text-[58px]">
-          Create <span className="text-accent">efficient</span> travel itineraries. <span className="font-semibold text-sub">Less backtracking, more exploring.</span>
+        {/* One sentence per line from md up; narrower screens let each sentence wrap. */}
+        <h1 className="font-display text-4xl leading-[1.06] font-bold tracking-[-0.03em] text-balance md:text-[42px] lg:text-[54px]">
+          <span className="block md:whitespace-nowrap">
+            Create <span className="text-accent">efficient</span> travel itineraries.
+          </span>{' '}
+          <span className="block text-[0.85em] font-semibold text-sub md:whitespace-nowrap">Less backtracking, more exploring.</span>
         </h1>
 
         <form

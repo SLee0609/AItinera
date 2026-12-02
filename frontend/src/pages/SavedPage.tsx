@@ -135,7 +135,7 @@ function SavedList() {
                   </span>
                   <span className="grid shrink-0 justify-items-end gap-[3px]">
                     {savings.percent > 0 && (
-                      <span className="rounded-full bg-accent-soft px-2 py-0.5 text-xs font-bold text-accent-ink">{savings.percent}% less travel</span>
+                      <span className="rounded-full bg-accent-soft px-2 py-0.5 text-xs font-bold text-accent-ink">{savings.percent}% travel time saved</span>
                     )}
                     <span className="text-xs text-sub">Saved {savedDate.format(new Date(trip.savedAt))}</span>
                   </span>
