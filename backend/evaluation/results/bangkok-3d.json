@@ -1,0 +1,331 @@
+{
+  "query": "Bangkok",
+  "city": "Bangkok, Thailand",
+  "days": 3,
+  "run_at": "2026-10-19T19:33:31.680872+00:00",
+  "settings": {
+    "gemini_model": "gemini-3.8-flash",
+    "gemini_thinking_level": "low",
+    "attractions_per_day": 4,
+    "candidates_per_day": 6,
+    "max_stops_per_day": 8,
+    "balance_tolerance": 1.25
+  },
+  "cap_minutes": 543.75,
+  "attractions": [
+    {
+      "name": "The Grand Palace",
+      "visit_minutes": 150,
+      "neighborhood": "Phra Nakhon",
+      "lat": 13.7498558,
+      "lng": 100.4915765
+    },
+    {
+      "name": "Wat Pho",
+      "visit_minutes": 90,
+      "neighborhood": "Phra Nakhon",
+      "lat": 13.7665279,
+      "lng": 100.5141165
+    },
+    {
+      "name": "Wat Arun Ratchawararam",
+      "visit_minutes": 75,
+      "neighborhood": "Bangkok Yai",
+      "lat": 13.743865200000002,
+      "lng": 100.488444
+    },
+    {
+      "name": "Chatuchak Weekend Market",
+      "visit_minutes": 240,
+      "neighborhood": "Chatuchak",
+      "lat": 13.799781,
+      "lng": 100.55042449999999
+    },
+    {
+      "name": "Jim Thompson House Museum",
+      "visit_minutes": 75,
+      "neighborhood": "Siam",
+      "lat": 13.7493569,
+      "lng": 100.5281613
+    },
+    {
+      "name": "Chinatown (Yaowarat)",
+      "visit_minutes": 150,
+      "neighborhood": "Samphanthawong",
+      "lat": 13.7373794,
+      "lng": 100.5129349
+    },
+    {
+      "name": "Wat Saket (The Golden Mount)",
+      "visit_minutes": 60,
+      "neighborhood": "Pom Prap Sattru Phai",
+      "lat": 13.7527691,
+      "lng": 100.50667449999999
+    },
+    {
+      "name": "Wat Traimit Withayaram Worawihan",
+      "visit_minutes": 45,
+      "neighborhood": "Talad Noi",
+      "lat": 13.737707499999999,
+      "lng": 100.5134545
+    },
+    {
+      "name": "Lumphini Park",
+      "visit_minutes": 60,
+      "neighborhood": "Silom",
+      "lat": 13.731428099999999,
+      "lng": 100.5416984
+    },
+    {
+      "name": "ICONSIAM",
+      "visit_minutes": 150,
+      "neighborhood": "Khlong San",
+      "lat": 13.7268131,
+      "lng": 100.51036669999999
+    },
+    {
+      "name": "Bangkok National Museum",
+      "visit_minutes": 120,
+      "neighborhood": "Phra Nakhon",
+      "lat": 13.7576171,
+      "lng": 100.4925167
+    },
+    {
+      "name": "King Power Mahanakhon",
+      "visit_minutes": 90,
+      "neighborhood": "Silom",
+      "lat": 13.7241538,
+      "lng": 100.52829260000001
+    }
+  ],
+  "matrix_elements": 58,
+  "times_s": {
+    "0,1": 2023.0,
+    "0,2": 701.0,
+    "0,6": 1667.0,
+    "0,7": 1286.0,
+    "0,10": 722.0,
+    "1,0": 1642.0,
+    "1,2": 2556.0,
+    "1,6": 1293.0,
+    "1,7": 2074.0,
+    "1,10": 1563.0,
+    "2,0": 747.0,
+    "2,1": 2921.0,
+    "2,3": 4073.0,
+    "2,6": 2335.0,
+    "2,7": 2455.0,
+    "2,10": 1306.0,
+    "3,4": 2229.0,
+    "4,5": 1470.0,
+    "4,8": 1617.0,
+    "4,9": 2726.0,
+    "4,11": 1173.0,
+    "5,4": 1426.0,
+    "5,6": 1428.0,
+    "5,7": 113.0,
+    "5,8": 1587.0,
+    "5,9": 1885.0,
+    "5,11": 1650.0,
+    "6,0": 1905.0,
+    "6,1": 1540.0,
+    "6,2": 2218.0,
+    "6,5": 1212.0,
+    "6,7": 1195.0,
+    "6,10": 1389.0,
+    "7,0": 2024.0,
+    "7,1": 2123.0,
+    "7,2": 1616.0,
+    "7,6": 1409.0,
+    "7,9": 2854.0,
+    "7,10": 1377.0,
+    "8,4": 1794.0,
+    "8,5": 1568.0,
+    "8,9": 2330.0,
+    "8,11": 1089.0,
+    "9,4": 2630.0,
+    "9,5": 1436.0,
+    "9,8": 2241.0,
+    "9,10": 2664.0,
+    "9,11": 1504.0,
+    "10,0": 679.0,
+    "10,1": 1817.0,
+    "10,2": 1285.0,
+    "10,6": 1903.0,
+    "10,7": 1393.0,
+    "10,11": 2797.0,
+    "11,4": 1177.0,
+    "11,5": 2253.0,
+    "11,8": 1398.0,
+    "11,9": 1381.0
+  },
+  "timings": {
+    "suggest_s": 9.298052875325084,
+    "verify_s": 0.7550727082416415,
+    "partition_s": 0.005220417398959398,
+    "llm_plan_s": 3.7917019580490887,
+    "routes_s": 0.36540883406996727,
+    "order_s": 0.0005898750387132168
+  },
+  "naive": {
+    "plan": [
+      [
+        0,
+        1,
+        2,
+        3
+      ],
+      [
+        4,
+        5,
+        6,
+        7
+      ],
+      [
+        8,
+        9,
+        10,
+        11
+      ]
+    ],
+    "travel_minutes": 343,
+    "day_travel_minutes": [
+      145,
+      68,
+      130
+    ],
+    "day_visit_minutes": [
+      555,
+      330,
+      420
+    ],
+    "day_stops": [
+      4,
+      4,
+      4
+    ],
+    "violations": [
+      "Day 1 has 555 minutes of visits; the limit is 543."
+    ]
+  },
+  "llm": {
+    "plan": [
+      [
+        10,
+        0,
+        1,
+        2
+      ],
+      [
+        6,
+        5,
+        7,
+        9
+      ],
+      [
+        3,
+        4,
+        8,
+        11
+      ]
+    ],
+    "travel_minutes": 240,
+    "day_travel_minutes": [
+      88,
+      70,
+      82
+    ],
+    "day_visit_minutes": [
+      435,
+      405,
+      465
+    ],
+    "day_stops": [
+      4,
+      4,
+      4
+    ],
+    "violations": [],
+    "attempts": 1,
+    "failed_attempt_violations": []
+  },
+  "aitinera": {
+    "plan": [
+      [
+        1,
+        6,
+        7,
+        10,
+        0,
+        2
+      ],
+      [
+        3
+      ],
+      [
+        9,
+        5,
+        8,
+        11,
+        4
+      ]
+    ],
+    "travel_minutes": 176,
+    "day_travel_minutes": [
+      88,
+      0,
+      88
+    ],
+    "day_visit_minutes": [
+      540,
+      240,
+      525
+    ],
+    "day_stops": [
+      6,
+      1,
+      5
+    ],
+    "violations": [],
+    "fell_back_to_naive": false
+  },
+  "aitinera_before_fallback": {
+    "plan": [
+      [
+        1,
+        6,
+        7,
+        10,
+        0,
+        2
+      ],
+      [
+        3
+      ],
+      [
+        9,
+        5,
+        8,
+        11,
+        4
+      ]
+    ],
+    "travel_minutes": 176,
+    "day_travel_minutes": [
+      88,
+      0,
+      88
+    ],
+    "day_visit_minutes": [
+      540,
+      240,
+      525
+    ],
+    "day_stops": [
+      6,
+      1,
+      5
+    ],
+    "violations": []
+  }
+}

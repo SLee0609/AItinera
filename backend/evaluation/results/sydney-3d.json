@@ -1,0 +1,331 @@
+{
+  "query": "Sydney",
+  "city": "Sydney NSW, Australia",
+  "days": 3,
+  "run_at": "2026-10-19T19:34:32.424278+00:00",
+  "settings": {
+    "gemini_model": "gemini-3.8-flash",
+    "gemini_thinking_level": "low",
+    "attractions_per_day": 4,
+    "candidates_per_day": 6,
+    "max_stops_per_day": 8,
+    "balance_tolerance": 1.25
+  },
+  "cap_minutes": 518.75,
+  "attractions": [
+    {
+      "name": "Sydney Opera House",
+      "visit_minutes": 90,
+      "neighborhood": "Circular Quay",
+      "lat": -33.856784399999995,
+      "lng": 151.21529669999998
+    },
+    {
+      "name": "Sydney Harbour Bridge",
+      "visit_minutes": 60,
+      "neighborhood": "The Rocks",
+      "lat": -33.8524067,
+      "lng": 151.2104916
+    },
+    {
+      "name": "Bondi Beach",
+      "visit_minutes": 120,
+      "neighborhood": "Bondi",
+      "lat": -33.8914755,
+      "lng": 151.2766845
+    },
+    {
+      "name": "Royal Botanic Garden Sydney",
+      "visit_minutes": 90,
+      "neighborhood": "Sydney CBD",
+      "lat": -33.864185899999995,
+      "lng": 151.2165708
+    },
+    {
+      "name": "Taronga Zoo Sydney",
+      "visit_minutes": 210,
+      "neighborhood": "Mosman",
+      "lat": -33.8435473,
+      "lng": 151.2413418
+    },
+    {
+      "name": "Manly Beach",
+      "visit_minutes": 180,
+      "neighborhood": "Manly",
+      "lat": -33.7931501,
+      "lng": 151.2876488
+    },
+    {
+      "name": "Darling Harbour",
+      "visit_minutes": 90,
+      "neighborhood": "Darling Harbour",
+      "lat": -33.874880000000005,
+      "lng": 151.2009
+    },
+    {
+      "name": "Bondi to Coogee Coastal Walk",
+      "visit_minutes": 150,
+      "neighborhood": "Bondi",
+      "lat": -33.9183926,
+      "lng": 151.2584756
+    },
+    {
+      "name": "Mrs Macquarie's Chair",
+      "visit_minutes": 30,
+      "neighborhood": "Sydney CBD",
+      "lat": -33.8596639,
+      "lng": 151.22257059999998
+    },
+    {
+      "name": "Art Gallery of New South Wales",
+      "visit_minutes": 120,
+      "neighborhood": "The Domain",
+      "lat": -33.8688037,
+      "lng": 151.2174138
+    },
+    {
+      "name": "Sydney Tower Eye",
+      "visit_minutes": 60,
+      "neighborhood": "Sydney CBD",
+      "lat": -33.8703155,
+      "lng": 151.2088801
+    },
+    {
+      "name": "Queen Victoria Building",
+      "visit_minutes": 45,
+      "neighborhood": "Sydney CBD",
+      "lat": -33.8717161,
+      "lng": 151.2067008
+    }
+  ],
+  "matrix_elements": 54,
+  "times_s": {
+    "0,1": 1924.0,
+    "0,3": 734.0,
+    "0,4": 2188.0,
+    "0,5": 2603.0,
+    "0,8": 1252.0,
+    "1,0": 1883.0,
+    "1,2": 4059.0,
+    "1,3": 1864.0,
+    "1,6": 1840.0,
+    "1,9": 2437.0,
+    "1,10": 1610.0,
+    "1,11": 1651.0,
+    "2,3": 3403.0,
+    "2,7": 2350.0,
+    "3,1": 1959.0,
+    "3,6": 1682.0,
+    "3,8": 752.0,
+    "3,9": 701.0,
+    "3,10": 892.0,
+    "3,11": 1072.0,
+    "4,0": 1937.0,
+    "4,5": 3631.0,
+    "4,8": 2587.0,
+    "5,0": 2846.0,
+    "5,4": 3176.0,
+    "5,6": 3628.0,
+    "5,8": 3479.0,
+    "6,1": 1820.0,
+    "6,3": 1543.0,
+    "6,7": 3427.0,
+    "6,9": 1338.0,
+    "6,10": 815.0,
+    "6,11": 775.0,
+    "7,2": 2906.0,
+    "8,0": 1246.0,
+    "8,4": 4318.0,
+    "8,5": 3521.0,
+    "8,9": 750.0,
+    "9,1": 2195.0,
+    "9,3": 623.0,
+    "9,6": 1213.0,
+    "9,10": 761.0,
+    "9,11": 854.0,
+    "10,1": 1578.0,
+    "10,2": 2923.0,
+    "10,3": 1044.0,
+    "10,6": 850.0,
+    "10,9": 758.0,
+    "10,11": 234.0,
+    "11,1": 1387.0,
+    "11,3": 912.0,
+    "11,6": 691.0,
+    "11,9": 1026.0,
+    "11,10": 225.0
+  },
+  "timings": {
+    "suggest_s": 9.139005749952048,
+    "verify_s": 1.2554890420287848,
+    "partition_s": 0.012614833656698465,
+    "llm_plan_s": 12.356952208094299,
+    "routes_s": 0.4164291671477258,
+    "order_s": 0.0013374588452279568
+  },
+  "naive": {
+    "plan": [
+      [
+        0,
+        1,
+        2,
+        3
+      ],
+      [
+        4,
+        5,
+        6,
+        7
+      ],
+      [
+        8,
+        9,
+        10,
+        11
+      ]
+    ],
+    "travel_minutes": 364,
+    "day_travel_minutes": [
+      157,
+      178,
+      29
+    ],
+    "day_visit_minutes": [
+      360,
+      630,
+      255
+    ],
+    "day_stops": [
+      4,
+      4,
+      4
+    ],
+    "violations": [
+      "Day 2 has 630 minutes of visits; the limit is 518."
+    ]
+  },
+  "llm": {
+    "plan": [
+      [
+        1,
+        0,
+        3,
+        8,
+        9
+      ],
+      [
+        4,
+        5
+      ],
+      [
+        6,
+        11,
+        10,
+        2,
+        7
+      ]
+    ],
+    "travel_minutes": 234,
+    "day_travel_minutes": [
+      68,
+      61,
+      105
+    ],
+    "day_visit_minutes": [
+      390,
+      390,
+      465
+    ],
+    "day_stops": [
+      5,
+      2,
+      5
+    ],
+    "violations": [],
+    "attempts": 2,
+    "failed_attempt_violations": [
+      [
+        "Day 2 has 585 minutes of visits; the limit is 518."
+      ]
+    ]
+  },
+  "aitinera": {
+    "plan": [
+      [
+        5,
+        4,
+        0,
+        8
+      ],
+      [
+        3,
+        9,
+        10,
+        11,
+        6,
+        1
+      ],
+      [
+        2,
+        7
+      ]
+    ],
+    "travel_minutes": 216,
+    "day_travel_minutes": [
+      106,
+      71,
+      39
+    ],
+    "day_visit_minutes": [
+      510,
+      465,
+      270
+    ],
+    "day_stops": [
+      4,
+      6,
+      2
+    ],
+    "violations": [],
+    "fell_back_to_naive": false
+  },
+  "aitinera_before_fallback": {
+    "plan": [
+      [
+        5,
+        4,
+        0,
+        8
+      ],
+      [
+        3,
+        9,
+        10,
+        11,
+        6,
+        1
+      ],
+      [
+        2,
+        7
+      ]
+    ],
+    "travel_minutes": 216,
+    "day_travel_minutes": [
+      106,
+      71,
+      39
+    ],
+    "day_visit_minutes": [
+      510,
+      465,
+      270
+    ],
+    "day_stops": [
+      4,
+      6,
+      2
+    ],
+    "violations": []
+  }
+}

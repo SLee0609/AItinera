@@ -1,0 +1,320 @@
+{
+  "query": "New York",
+  "city": "New York, NY, USA",
+  "days": 3,
+  "run_at": "2026-10-19T19:29:47.790234+00:00",
+  "settings": {
+    "gemini_model": "gemini-3.8-flash",
+    "gemini_thinking_level": "low",
+    "attractions_per_day": 4,
+    "candidates_per_day": 6,
+    "max_stops_per_day": 8,
+    "balance_tolerance": 1.25
+  },
+  "cap_minutes": 612.5,
+  "attractions": [
+    {
+      "name": "Central Park",
+      "visit_minutes": 180,
+      "neighborhood": "Manhattan",
+      "lat": 40.7825547,
+      "lng": -73.9655834
+    },
+    {
+      "name": "Statue of Liberty National Monument",
+      "visit_minutes": 180,
+      "neighborhood": "New York Harbor",
+      "lat": 40.6892494,
+      "lng": -74.04450039999999
+    },
+    {
+      "name": "The Metropolitan Museum of Art",
+      "visit_minutes": 240,
+      "neighborhood": "Upper East Side",
+      "lat": 40.7794366,
+      "lng": -73.963244
+    },
+    {
+      "name": "Empire State Building",
+      "visit_minutes": 90,
+      "neighborhood": "Midtown Manhattan",
+      "lat": 40.7484405,
+      "lng": -73.98566439999999
+    },
+    {
+      "name": "Brooklyn Bridge",
+      "visit_minutes": 60,
+      "neighborhood": "Lower Manhattan",
+      "lat": 40.7060855,
+      "lng": -73.9968643
+    },
+    {
+      "name": "National September 11 Memorial & Museum",
+      "visit_minutes": 150,
+      "neighborhood": "Financial District",
+      "lat": 40.7115776,
+      "lng": -74.0133362
+    },
+    {
+      "name": "Times Square",
+      "visit_minutes": 45,
+      "neighborhood": "Midtown Manhattan",
+      "lat": 40.7579747,
+      "lng": -73.9855426
+    },
+    {
+      "name": "Top of the Rock",
+      "visit_minutes": 75,
+      "neighborhood": "Midtown Manhattan",
+      "lat": 40.7593495,
+      "lng": -73.9794087
+    },
+    {
+      "name": "The High Line",
+      "visit_minutes": 75,
+      "neighborhood": "Chelsea",
+      "lat": 40.747992499999995,
+      "lng": -74.0047649
+    },
+    {
+      "name": "Grand Central Terminal",
+      "visit_minutes": 45,
+      "neighborhood": "Midtown Manhattan",
+      "lat": 40.752714,
+      "lng": -73.97722689999999
+    },
+    {
+      "name": "Museum of Modern Art",
+      "visit_minutes": 150,
+      "neighborhood": "Midtown Manhattan",
+      "lat": 40.7614327,
+      "lng": -73.97762159999999
+    },
+    {
+      "name": "American Museum of Natural History",
+      "visit_minutes": 180,
+      "neighborhood": "Upper West Side",
+      "lat": 40.7813241,
+      "lng": -73.9739882
+    }
+  ],
+  "matrix_elements": 47,
+  "times_s": {
+    "0,1": 4894.0,
+    "0,2": 519.0,
+    "0,11": 789.0,
+    "1,2": 4713.0,
+    "1,4": 4089.0,
+    "1,5": 2571.0,
+    "2,0": 559.0,
+    "2,3": 1130.0,
+    "2,11": 793.0,
+    "3,6": 695.0,
+    "3,7": 635.0,
+    "3,8": 1065.0,
+    "3,9": 833.0,
+    "3,10": 857.0,
+    "4,1": 3915.0,
+    "4,5": 1255.0,
+    "5,1": 2588.0,
+    "5,4": 1429.0,
+    "5,6": 1308.0,
+    "6,3": 685.0,
+    "6,7": 543.0,
+    "6,8": 1137.0,
+    "6,9": 549.0,
+    "6,10": 796.0,
+    "7,3": 609.0,
+    "7,6": 629.0,
+    "7,8": 1288.0,
+    "7,9": 537.0,
+    "7,10": 380.0,
+    "8,3": 1320.0,
+    "8,6": 1187.0,
+    "8,7": 1406.0,
+    "8,9": 1570.0,
+    "8,10": 1386.0,
+    "9,3": 693.0,
+    "9,6": 523.0,
+    "9,7": 712.0,
+    "9,8": 1515.0,
+    "9,10": 817.0,
+    "10,3": 979.0,
+    "10,6": 703.0,
+    "10,7": 378.0,
+    "10,8": 1277.0,
+    "10,9": 761.0,
+    "10,11": 1514.0,
+    "11,0": 949.0,
+    "11,2": 953.0
+  },
+  "timings": {
+    "suggest_s": 9.329629332758486,
+    "verify_s": 0.8285974580794573,
+    "partition_s": 0.005002874881029129,
+    "llm_plan_s": 4.43305766582489,
+    "routes_s": 0.40842245891690254,
+    "order_s": 0.001987915951758623
+  },
+  "naive": {
+    "plan": [
+      [
+        0,
+        1,
+        2,
+        3
+      ],
+      [
+        4,
+        5,
+        6,
+        7
+      ],
+      [
+        8,
+        9,
+        10,
+        11
+      ]
+    ],
+    "travel_minutes": 297,
+    "day_travel_minutes": [
+      180,
+      52,
+      65
+    ],
+    "day_visit_minutes": [
+      690,
+      330,
+      450
+    ],
+    "day_stops": [
+      4,
+      4,
+      4
+    ],
+    "violations": [
+      "Day 1 has 690 minutes of visits; the limit is 612."
+    ]
+  },
+  "llm": {
+    "plan": [
+      [
+        11,
+        0,
+        2
+      ],
+      [
+        8,
+        3,
+        9,
+        6,
+        7,
+        10
+      ],
+      [
+        1,
+        5,
+        4
+      ]
+    ],
+    "travel_minutes": 152,
+    "day_travel_minutes": [
+      25,
+      60,
+      67
+    ],
+    "day_visit_minutes": [
+      600,
+      480,
+      390
+    ],
+    "day_stops": [
+      3,
+      6,
+      3
+    ],
+    "violations": [],
+    "attempts": 1,
+    "failed_attempt_violations": []
+  },
+  "aitinera": {
+    "plan": [
+      [
+        0,
+        2,
+        11
+      ],
+      [
+        4,
+        5,
+        1
+      ],
+      [
+        10,
+        7,
+        9,
+        6,
+        3,
+        8
+      ]
+    ],
+    "travel_minutes": 139,
+    "day_travel_minutes": [
+      22,
+      64,
+      53
+    ],
+    "day_visit_minutes": [
+      600,
+      390,
+      480
+    ],
+    "day_stops": [
+      3,
+      3,
+      6
+    ],
+    "violations": [],
+    "fell_back_to_naive": false
+  },
+  "aitinera_before_fallback": {
+    "plan": [
+      [
+        0,
+        2,
+        11
+      ],
+      [
+        4,
+        5,
+        1
+      ],
+      [
+        10,
+        7,
+        9,
+        6,
+        3,
+        8
+      ]
+    ],
+    "travel_minutes": 139,
+    "day_travel_minutes": [
+      22,
+      64,
+      53
+    ],
+    "day_visit_minutes": [
+      600,
+      390,
+      480
+    ],
+    "day_stops": [
+      3,
+      3,
+      6
+    ],
+    "violations": []
+  }
+}

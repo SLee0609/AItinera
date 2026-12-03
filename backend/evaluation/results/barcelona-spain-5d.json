@@ -1,0 +1,487 @@
+{
+  "query": "Barcelona, Spain",
+  "city": "Barcelona, Spain",
+  "days": 5,
+  "run_at": "2026-10-19T19:32:05.026598+00:00",
+  "settings": {
+    "gemini_model": "gemini-3.8-flash",
+    "gemini_thinking_level": "low",
+    "attractions_per_day": 4,
+    "candidates_per_day": 6,
+    "max_stops_per_day": 8,
+    "balance_tolerance": 1.25
+  },
+  "cap_minutes": 408.75,
+  "attractions": [
+    {
+      "name": "Basílica de la Sagrada Família",
+      "visit_minutes": 120,
+      "neighborhood": "Eixample",
+      "lat": 41.4036299,
+      "lng": 2.1743558
+    },
+    {
+      "name": "Park Güell",
+      "visit_minutes": 90,
+      "neighborhood": "Gràcia",
+      "lat": 41.4144948,
+      "lng": 2.1526945
+    },
+    {
+      "name": "Casa Batlló",
+      "visit_minutes": 75,
+      "neighborhood": "Eixample",
+      "lat": 41.3917,
+      "lng": 2.164918
+    },
+    {
+      "name": "Gothic Quarter",
+      "visit_minutes": 120,
+      "neighborhood": "Ciutat Vella",
+      "lat": 41.3819247,
+      "lng": 2.1773051999999997
+    },
+    {
+      "name": "Casa Milà",
+      "visit_minutes": 75,
+      "neighborhood": "Eixample",
+      "lat": 41.3952155,
+      "lng": 2.1619024
+    },
+    {
+      "name": "La Rambla",
+      "visit_minutes": 45,
+      "neighborhood": "Ciutat Vella",
+      "lat": 41.3856087,
+      "lng": 2.1698166
+    },
+    {
+      "name": "Mercado de La Boqueria",
+      "visit_minutes": 45,
+      "neighborhood": "El Raval",
+      "lat": 41.3817399,
+      "lng": 2.1715853
+    },
+    {
+      "name": "Picasso Museum Barcelona",
+      "visit_minutes": 90,
+      "neighborhood": "El Born",
+      "lat": 41.3852706,
+      "lng": 2.1809472
+    },
+    {
+      "name": "Palau de la Música Catalana",
+      "visit_minutes": 60,
+      "neighborhood": "Sant Pere",
+      "lat": 41.3875752,
+      "lng": 2.1753128
+    },
+    {
+      "name": "Barcelona Cathedral",
+      "visit_minutes": 60,
+      "neighborhood": "Gothic Quarter",
+      "lat": 41.383962000000004,
+      "lng": 2.1761991
+    },
+    {
+      "name": "Parc de la Ciutadella",
+      "visit_minutes": 60,
+      "neighborhood": "Ciutat Vella",
+      "lat": 41.388123,
+      "lng": 2.1860152
+    },
+    {
+      "name": "Montjuïc Castle",
+      "visit_minutes": 90,
+      "neighborhood": "Sants-Montjuïc",
+      "lat": 41.362959,
+      "lng": 2.1650636
+    },
+    {
+      "name": "National Art Museum of Catalonia",
+      "visit_minutes": 120,
+      "neighborhood": "Sants-Montjuïc",
+      "lat": 41.3684399,
+      "lng": 2.1535699999999998
+    },
+    {
+      "name": "Barceloneta Beach",
+      "visit_minutes": 90,
+      "neighborhood": "La Barceloneta",
+      "lat": 41.3783713,
+      "lng": 2.1924685
+    },
+    {
+      "name": "Santa Maria del Mar",
+      "visit_minutes": 45,
+      "neighborhood": "El Born",
+      "lat": 41.383887099999995,
+      "lng": 2.1820711
+    },
+    {
+      "name": "Sant Pau Art Nouveau Site",
+      "visit_minutes": 90,
+      "neighborhood": "El Guinardó",
+      "lat": 41.411707199999995,
+      "lng": 2.1743395
+    },
+    {
+      "name": "Magic Fountain of Montjuïc",
+      "visit_minutes": 30,
+      "neighborhood": "Sants-Montjuïc",
+      "lat": 41.3711603,
+      "lng": 2.1517402
+    },
+    {
+      "name": "Bunkers del Carmel",
+      "visit_minutes": 60,
+      "neighborhood": "El Carmel",
+      "lat": 41.419238,
+      "lng": 2.1617745999999998
+    },
+    {
+      "name": "Tibidabo Amusement Park",
+      "visit_minutes": 180,
+      "neighborhood": "Sarrià-Sant Gervasi",
+      "lat": 41.421631999999995,
+      "lng": 2.1194491
+    },
+    {
+      "name": "Camp Nou",
+      "visit_minutes": 90,
+      "neighborhood": "Les Corts",
+      "lat": 41.380896,
+      "lng": 2.1228198
+    }
+  ],
+  "matrix_elements": 88,
+  "times_s": {
+    "0,1": 1956.0,
+    "0,4": 576.0,
+    "0,15": 596.0,
+    "0,17": 2439.0,
+    "1,0": 1824.0,
+    "1,2": 1441.0,
+    "1,15": 1397.0,
+    "1,17": 1249.0,
+    "2,3": 763.0,
+    "2,4": 455.0,
+    "2,5": 330.0,
+    "2,6": 425.0,
+    "2,8": 587.0,
+    "2,9": 762.0,
+    "3,6": 477.0,
+    "3,7": 482.0,
+    "3,10": 1027.0,
+    "3,13": 853.0,
+    "3,14": 491.0,
+    "4,2": 401.0,
+    "4,5": 658.0,
+    "4,6": 667.0,
+    "4,8": 1104.0,
+    "4,9": 1307.0,
+    "5,2": 342.0,
+    "5,4": 536.0,
+    "5,6": 371.0,
+    "5,8": 457.0,
+    "5,9": 640.0,
+    "6,2": 427.0,
+    "6,4": 621.0,
+    "6,5": 408.0,
+    "6,7": 864.0,
+    "6,8": 805.0,
+    "6,9": 481.0,
+    "7,3": 522.0,
+    "7,10": 579.0,
+    "7,13": 806.0,
+    "7,14": 179.0,
+    "8,2": 577.0,
+    "8,4": 1057.0,
+    "8,5": 605.0,
+    "8,6": 800.0,
+    "8,9": 411.0,
+    "9,2": 958.0,
+    "9,3": 284.0,
+    "9,4": 1225.0,
+    "9,5": 571.0,
+    "9,6": 473.0,
+    "9,8": 404.0,
+    "9,10": 1005.0,
+    "10,3": 1006.0,
+    "10,7": 568.0,
+    "10,11": 3010.0,
+    "10,13": 1080.0,
+    "10,14": 694.0,
+    "11,12": 1523.0,
+    "11,16": 1503.0,
+    "11,19": 3433.0,
+    "12,11": 1501.0,
+    "12,13": 2460.0,
+    "12,16": 343.0,
+    "12,19": 1915.0,
+    "13,3": 979.0,
+    "13,7": 904.0,
+    "13,10": 1097.0,
+    "13,14": 589.0,
+    "14,3": 530.0,
+    "14,7": 181.0,
+    "14,10": 704.0,
+    "14,13": 610.0,
+    "14,15": 1585.0,
+    "15,0": 571.0,
+    "15,1": 1803.0,
+    "15,17": 2223.0,
+    "16,11": 1572.0,
+    "16,12": 401.0,
+    "16,17": 3277.0,
+    "16,19": 1522.0,
+    "17,0": 2246.0,
+    "17,1": 1089.0,
+    "17,15": 1695.0,
+    "17,18": 3447.0,
+    "18,1": 2893.0,
+    "18,19": 3914.0,
+    "19,11": 3661.0,
+    "19,12": 2289.0,
+    "19,16": 1897.0
+  },
+  "timings": {
+    "suggest_s": 16.304252709262073,
+    "verify_s": 1.4461473748087883,
+    "partition_s": 0.06408491730690002,
+    "llm_plan_s": 2.3449932080693543,
+    "routes_s": 2.5471515832468867,
+    "order_s": 0.0028317496180534363
+  },
+  "naive": {
+    "plan": [
+      [
+        0,
+        1,
+        2,
+        3
+      ],
+      [
+        4,
+        5,
+        6,
+        7
+      ],
+      [
+        8,
+        9,
+        10,
+        11
+      ],
+      [
+        12,
+        13,
+        14,
+        15
+      ],
+      [
+        16,
+        17,
+        18,
+        19
+      ]
+    ],
+    "travel_minutes": 429,
+    "day_travel_minutes": [
+      70,
+      31,
+      74,
+      77,
+      177
+    ],
+    "day_visit_minutes": [
+      405,
+      255,
+      270,
+      345,
+      360
+    ],
+    "day_stops": [
+      4,
+      4,
+      4,
+      4,
+      4
+    ],
+    "violations": []
+  },
+  "llm": {
+    "plan": [
+      [
+        18,
+        1,
+        17
+      ],
+      [
+        15,
+        0,
+        4,
+        2
+      ],
+      [
+        8,
+        9,
+        3,
+        6,
+        5
+      ],
+      [
+        7,
+        14,
+        10,
+        13
+      ],
+      [
+        19,
+        12,
+        16,
+        11
+      ]
+    ],
+    "travel_minutes": 226,
+    "day_travel_minutes": [
+      69,
+      27,
+      27,
+      33,
+      70
+    ],
+    "day_visit_minutes": [
+      330,
+      360,
+      330,
+      285,
+      330
+    ],
+    "day_stops": [
+      3,
+      4,
+      5,
+      4,
+      4
+    ],
+    "violations": [],
+    "attempts": 1,
+    "failed_attempt_violations": []
+  },
+  "aitinera": {
+    "plan": [
+      [
+        17,
+        1,
+        15,
+        0
+      ],
+      [
+        4,
+        2,
+        5,
+        6,
+        9,
+        8
+      ],
+      [
+        10,
+        7,
+        14,
+        3,
+        13
+      ],
+      [
+        11,
+        12,
+        16,
+        19
+      ],
+      [
+        18
+      ]
+    ],
+    "travel_minutes": 176,
+    "day_travel_minutes": [
+      51,
+      34,
+      35,
+      56,
+      0
+    ],
+    "day_visit_minutes": [
+      360,
+      360,
+      405,
+      330,
+      180
+    ],
+    "day_stops": [
+      4,
+      6,
+      5,
+      4,
+      1
+    ],
+    "violations": [],
+    "fell_back_to_naive": false
+  },
+  "aitinera_before_fallback": {
+    "plan": [
+      [
+        17,
+        1,
+        15,
+        0
+      ],
+      [
+        4,
+        2,
+        5,
+        6,
+        9,
+        8
+      ],
+      [
+        10,
+        7,
+        14,
+        3,
+        13
+      ],
+      [
+        11,
+        12,
+        16,
+        19
+      ],
+      [
+        18
+      ]
+    ],
+    "travel_minutes": 176,
+    "day_travel_minutes": [
+      51,
+      34,
+      35,
+      56,
+      0
+    ],
+    "day_visit_minutes": [
+      360,
+      360,
+      405,
+      330,
+      180
+    ],
+    "day_stops": [
+      4,
+      6,
+      5,
+      4,
+      1
+    ],
+    "violations": []
+  }
+}

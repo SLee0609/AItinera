@@ -1,0 +1,497 @@
+{
+  "query": "Bangkok",
+  "city": "Bangkok, Thailand",
+  "days": 5,
+  "run_at": "2026-10-19T19:34:00.185772+00:00",
+  "settings": {
+    "gemini_model": "gemini-3.8-flash",
+    "gemini_thinking_level": "low",
+    "attractions_per_day": 4,
+    "candidates_per_day": 6,
+    "max_stops_per_day": 8,
+    "balance_tolerance": 1.25
+  },
+  "cap_minutes": 498.75,
+  "attractions": [
+    {
+      "name": "The Grand Palace",
+      "visit_minutes": 150,
+      "neighborhood": "Phra Nakhon",
+      "lat": 13.7498558,
+      "lng": 100.4915765
+    },
+    {
+      "name": "Wat Phra Kaew",
+      "visit_minutes": 90,
+      "neighborhood": "Phra Nakhon",
+      "lat": 13.7464237,
+      "lng": 100.4927733
+    },
+    {
+      "name": "Wat Pho",
+      "visit_minutes": 90,
+      "neighborhood": "Phra Nakhon",
+      "lat": 13.7665279,
+      "lng": 100.5141165
+    },
+    {
+      "name": "Wat Arun Ratchawararam",
+      "visit_minutes": 75,
+      "neighborhood": "Bangkok Yai",
+      "lat": 13.743865200000002,
+      "lng": 100.488444
+    },
+    {
+      "name": "Chatuchak Weekend Market",
+      "visit_minutes": 240,
+      "neighborhood": "Chatuchak",
+      "lat": 13.799781,
+      "lng": 100.55042449999999
+    },
+    {
+      "name": "Chinatown Bangkok",
+      "visit_minutes": 180,
+      "neighborhood": "Samphanthawong",
+      "lat": 13.7408624,
+      "lng": 100.5086773
+    },
+    {
+      "name": "Jim Thompson House Museum",
+      "visit_minutes": 75,
+      "neighborhood": "Pathum Wan",
+      "lat": 13.7493569,
+      "lng": 100.5281613
+    },
+    {
+      "name": "Wat Traimit Wireless",
+      "visit_minutes": 45,
+      "neighborhood": "Samphanthawong",
+      "lat": 13.737707499999999,
+      "lng": 100.5134545
+    },
+    {
+      "name": "Wat Saket",
+      "visit_minutes": 60,
+      "neighborhood": "Pom Prap Sattru Phai",
+      "lat": 13.7527691,
+      "lng": 100.50667449999999
+    },
+    {
+      "name": "Asiatique The Riverfront",
+      "visit_minutes": 150,
+      "neighborhood": "Bang Kho Laem",
+      "lat": 13.705044599999999,
+      "lng": 100.5019615
+    },
+    {
+      "name": "Lumphini Park",
+      "visit_minutes": 60,
+      "neighborhood": "Pathum Wan",
+      "lat": 13.731428099999999,
+      "lng": 100.5416984
+    },
+    {
+      "name": "ICONSIAM",
+      "visit_minutes": 180,
+      "neighborhood": "Khlong San",
+      "lat": 13.7268131,
+      "lng": 100.51036669999999
+    },
+    {
+      "name": "Bangkok National Museum",
+      "visit_minutes": 120,
+      "neighborhood": "Phra Nakhon",
+      "lat": 13.7576171,
+      "lng": 100.4925167
+    },
+    {
+      "name": "Khao San Road",
+      "visit_minutes": 90,
+      "neighborhood": "Phra Nakhon",
+      "lat": 13.7589206,
+      "lng": 100.4972578
+    },
+    {
+      "name": "King Power Mahanakhon SkyWalk",
+      "visit_minutes": 75,
+      "neighborhood": "Bang Rak",
+      "lat": 13.7240107,
+      "lng": 100.52847709999999
+    },
+    {
+      "name": "Pak Khlong Talat",
+      "visit_minutes": 45,
+      "neighborhood": "Phra Nakhon",
+      "lat": 13.751089299999999,
+      "lng": 100.4444784
+    },
+    {
+      "name": "Bangkok Art and Culture Centre",
+      "visit_minutes": 90,
+      "neighborhood": "Pathum Wan",
+      "lat": 13.746733899999999,
+      "lng": 100.53021679999999
+    },
+    {
+      "name": "Benjakitti Forest Park",
+      "visit_minutes": 90,
+      "neighborhood": "Khlong Toei",
+      "lat": 13.7292327,
+      "lng": 100.558726
+    },
+    {
+      "name": "Erawan Shrine",
+      "visit_minutes": 30,
+      "neighborhood": "Pathum Wan",
+      "lat": 13.7443437,
+      "lng": 100.5404554
+    },
+    {
+      "name": "Wat Suthat Thepwararam",
+      "visit_minutes": 60,
+      "neighborhood": "Phra Nakhon",
+      "lat": 13.7510446,
+      "lng": 100.5010927
+    }
+  ],
+  "matrix_elements": 92,
+  "times_s": {
+    "0,1": 745.0,
+    "0,3": 701.0,
+    "0,12": 722.0,
+    "0,15": 3504.0,
+    "1,0": 755.0,
+    "1,2": 2077.0,
+    "1,3": 955.0,
+    "1,12": 924.0,
+    "1,15": 3427.0,
+    "2,3": 2556.0,
+    "2,6": 1687.0,
+    "2,10": 2654.0,
+    "2,16": 1596.0,
+    "2,17": 3103.0,
+    "2,18": 1909.0,
+    "3,0": 747.0,
+    "3,1": 973.0,
+    "3,12": 1306.0,
+    "3,15": 3580.0,
+    "4,5": 3024.0,
+    "5,6": 1364.0,
+    "5,7": 544.0,
+    "5,8": 1443.0,
+    "5,13": 1504.0,
+    "5,19": 1142.0,
+    "6,2": 1565.0,
+    "6,7": 1536.0,
+    "6,10": 1617.0,
+    "6,16": 480.0,
+    "6,17": 2229.0,
+    "6,18": 973.0,
+    "7,5": 563.0,
+    "7,8": 1409.0,
+    "7,11": 2854.0,
+    "7,13": 2446.0,
+    "7,19": 1410.0,
+    "8,5": 1054.0,
+    "8,7": 1195.0,
+    "8,9": 3161.0,
+    "8,13": 1256.0,
+    "8,19": 665.0,
+    "9,10": 2359.0,
+    "9,11": 1782.0,
+    "9,14": 1699.0,
+    "10,2": 2829.0,
+    "10,6": 1794.0,
+    "10,11": 2330.0,
+    "10,16": 1532.0,
+    "10,17": 1593.0,
+    "10,18": 858.0,
+    "11,9": 1875.0,
+    "11,14": 1511.0,
+    "12,0": 679.0,
+    "12,1": 834.0,
+    "12,3": 1285.0,
+    "12,13": 777.0,
+    "12,15": 2759.0,
+    "13,5": 1987.0,
+    "13,7": 2074.0,
+    "13,8": 1132.0,
+    "13,14": 2541.0,
+    "13,19": 1112.0,
+    "14,9": 1709.0,
+    "14,10": 1404.0,
+    "14,11": 1387.0,
+    "14,15": 3905.0,
+    "15,0": 2871.0,
+    "15,1": 3093.0,
+    "15,3": 2251.0,
+    "15,5": 3023.0,
+    "15,12": 2272.0,
+    "16,2": 1903.0,
+    "16,6": 462.0,
+    "16,10": 1265.0,
+    "16,17": 1942.0,
+    "16,18": 621.0,
+    "17,2": 3525.0,
+    "17,6": 2318.0,
+    "17,10": 1954.0,
+    "17,16": 2041.0,
+    "17,18": 1559.0,
+    "18,2": 2109.0,
+    "18,4": 2179.0,
+    "18,6": 862.0,
+    "18,10": 868.0,
+    "18,16": 1077.0,
+    "18,17": 1640.0,
+    "18,19": 1955.0,
+    "19,5": 1190.0,
+    "19,7": 995.0,
+    "19,8": 662.0,
+    "19,13": 1116.0
+  },
+  "timings": {
+    "suggest_s": 14.226500374730676,
+    "verify_s": 1.3870104593224823,
+    "partition_s": 0.06782266590744257,
+    "llm_plan_s": 11.984962374903262,
+    "routes_s": 0.8358580423519015,
+    "order_s": 0.001943875104188919
+  },
+  "naive": {
+    "plan": [
+      [
+        0,
+        1,
+        2,
+        3
+      ],
+      [
+        4,
+        5,
+        6,
+        7
+      ],
+      [
+        8,
+        9,
+        10,
+        11
+      ],
+      [
+        12,
+        13,
+        14,
+        15
+      ],
+      [
+        16,
+        17,
+        18,
+        19
+      ]
+    ],
+    "travel_minutes": 531,
+    "day_travel_minutes": [
+      90,
+      99,
+      131,
+      120,
+      91
+    ],
+    "day_visit_minutes": [
+      405,
+      540,
+      450,
+      330,
+      270
+    ],
+    "day_stops": [
+      4,
+      4,
+      4,
+      4,
+      4
+    ],
+    "violations": [
+      "Day 2 has 540 minutes of visits; the limit is 498."
+    ]
+  },
+  "llm": {
+    "plan": [
+      [
+        0,
+        1,
+        2,
+        3
+      ],
+      [
+        12,
+        13,
+        8,
+        19
+      ],
+      [
+        15,
+        5,
+        7,
+        11
+      ],
+      [
+        9,
+        14,
+        10,
+        17
+      ],
+      [
+        6,
+        16,
+        18,
+        4
+      ]
+    ],
+    "travel_minutes": 372,
+    "day_travel_minutes": [
+      90,
+      43,
+      107,
+      78,
+      54
+    ],
+    "day_visit_minutes": [
+      405,
+      330,
+      450,
+      375,
+      435
+    ],
+    "day_stops": [
+      4,
+      4,
+      4,
+      4,
+      4
+    ],
+    "violations": [],
+    "attempts": 2,
+    "failed_attempt_violations": [
+      [
+        "Day 1 has 525 minutes of visits; the limit is 498."
+      ]
+    ]
+  },
+  "aitinera": {
+    "plan": [
+      [
+        15,
+        3,
+        0,
+        12,
+        1
+      ],
+      [
+        2,
+        6,
+        16,
+        18,
+        10,
+        17
+      ],
+      [
+        4
+      ],
+      [
+        13,
+        8,
+        19,
+        7,
+        5
+      ],
+      [
+        9,
+        14,
+        11
+      ]
+    ],
+    "travel_minutes": 270,
+    "day_travel_minutes": [
+      76,
+      87,
+      0,
+      56,
+      51
+    ],
+    "day_visit_minutes": [
+      480,
+      435,
+      240,
+      435,
+      405
+    ],
+    "day_stops": [
+      5,
+      6,
+      1,
+      5,
+      3
+    ],
+    "violations": [],
+    "fell_back_to_naive": false
+  },
+  "aitinera_before_fallback": {
+    "plan": [
+      [
+        15,
+        3,
+        0,
+        12,
+        1
+      ],
+      [
+        2,
+        6,
+        16,
+        18,
+        10,
+        17
+      ],
+      [
+        4
+      ],
+      [
+        13,
+        8,
+        19,
+        7,
+        5
+      ],
+      [
+        9,
+        14,
+        11
+      ]
+    ],
+    "travel_minutes": 270,
+    "day_travel_minutes": [
+      76,
+      87,
+      0,
+      56,
+      51
+    ],
+    "day_visit_minutes": [
+      480,
+      435,
+      240,
+      435,
+      405
+    ],
+    "day_stops": [
+      5,
+      6,
+      1,
+      5,
+      3
+    ],
+    "violations": []
+  }
+}

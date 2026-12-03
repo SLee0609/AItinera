@@ -1,0 +1,498 @@
+{
+  "query": "Rome",
+  "city": "Rome, Metropolitan City of Rome Capital, Italy",
+  "days": 5,
+  "run_at": "2026-10-19T19:28:25.134857+00:00",
+  "settings": {
+    "gemini_model": "gemini-3.8-flash",
+    "gemini_thinking_level": "low",
+    "attractions_per_day": 4,
+    "candidates_per_day": 6,
+    "max_stops_per_day": 8,
+    "balance_tolerance": 1.25
+  },
+  "cap_minutes": 401.25,
+  "attractions": [
+    {
+      "name": "Colosseum",
+      "visit_minutes": 90,
+      "neighborhood": "Celio",
+      "lat": 41.8902102,
+      "lng": 12.4922309
+    },
+    {
+      "name": "St. Peter's Basilica",
+      "visit_minutes": 120,
+      "neighborhood": "Vatican City",
+      "lat": 41.902166699999995,
+      "lng": 12.4539367
+    },
+    {
+      "name": "Vatican Museums",
+      "visit_minutes": 180,
+      "neighborhood": "Vatican City",
+      "lat": 41.9064878,
+      "lng": 12.4536413
+    },
+    {
+      "name": "Pantheon",
+      "visit_minutes": 45,
+      "neighborhood": "Pigna",
+      "lat": 41.8986108,
+      "lng": 12.4768729
+    },
+    {
+      "name": "Roman Forum",
+      "visit_minutes": 120,
+      "neighborhood": "Campitelli",
+      "lat": 41.892090599999996,
+      "lng": 12.4864378
+    },
+    {
+      "name": "Trevi Fountain",
+      "visit_minutes": 30,
+      "neighborhood": "Trevi",
+      "lat": 41.900932499999996,
+      "lng": 12.483312999999999
+    },
+    {
+      "name": "Palatine Hill",
+      "visit_minutes": 90,
+      "neighborhood": "Campitelli",
+      "lat": 41.8833333,
+      "lng": 12.4833333
+    },
+    {
+      "name": "Piazza Navona",
+      "visit_minutes": 45,
+      "neighborhood": "Parione",
+      "lat": 41.8991328,
+      "lng": 12.4732921
+    },
+    {
+      "name": "Borghese Gallery and Museum",
+      "visit_minutes": 120,
+      "neighborhood": "Pinciano",
+      "lat": 41.9142103,
+      "lng": 12.4921442
+    },
+    {
+      "name": "Spanish Steps",
+      "visit_minutes": 30,
+      "neighborhood": "Campo Marzio",
+      "lat": 41.905989999999996,
+      "lng": 12.482775
+    },
+    {
+      "name": "Castel Sant'Angelo",
+      "visit_minutes": 90,
+      "neighborhood": "Borgo",
+      "lat": 41.9030632,
+      "lng": 12.466275999999999
+    },
+    {
+      "name": "Trastevere",
+      "visit_minutes": 120,
+      "neighborhood": "Trastevere",
+      "lat": 41.8848294,
+      "lng": 12.4704017
+    },
+    {
+      "name": "Capitoline Museums",
+      "visit_minutes": 120,
+      "neighborhood": "Campitelli",
+      "lat": 41.8929428,
+      "lng": 12.4825577
+    },
+    {
+      "name": "Basilica of St. John Lateran",
+      "visit_minutes": 60,
+      "neighborhood": "San Giovanni",
+      "lat": 41.8858811,
+      "lng": 12.505673
+    },
+    {
+      "name": "Basilica Papale di Santa Maria Maggiore",
+      "visit_minutes": 60,
+      "neighborhood": "Esquilino",
+      "lat": 41.897598599999995,
+      "lng": 12.498408399999999
+    },
+    {
+      "name": "Campo de' Fiori",
+      "visit_minutes": 45,
+      "neighborhood": "Parione",
+      "lat": 41.8954097,
+      "lng": 12.472202
+    },
+    {
+      "name": "Villa Borghese",
+      "visit_minutes": 90,
+      "neighborhood": "Pinciano",
+      "lat": 41.9138782,
+      "lng": 12.485381799999999
+    },
+    {
+      "name": "Altar of the Fatherland",
+      "visit_minutes": 60,
+      "neighborhood": "Campitelli",
+      "lat": 41.894891,
+      "lng": 12.482954099999999
+    },
+    {
+      "name": "Circus Maximus",
+      "visit_minutes": 30,
+      "neighborhood": "Ripa",
+      "lat": 41.8858762,
+      "lng": 12.4857578
+    },
+    {
+      "name": "Catacombs of St. Callixtus",
+      "visit_minutes": 60,
+      "neighborhood": "Appio-Latino",
+      "lat": 41.8589433,
+      "lng": 12.510704299999999
+    }
+  ],
+  "matrix_elements": 93,
+  "times_s": {
+    "0,1": 2275.0,
+    "0,4": 744.0,
+    "0,13": 1029.0,
+    "0,14": 1042.0,
+    "0,17": 1039.0,
+    "1,2": 1008.0,
+    "1,10": 1278.0,
+    "2,1": 899.0,
+    "2,3": 1951.0,
+    "2,10": 1679.0,
+    "3,7": 302.0,
+    "3,8": 1636.0,
+    "3,9": 980.0,
+    "3,15": 580.0,
+    "3,16": 1626.0,
+    "4,0": 606.0,
+    "4,5": 983.0,
+    "4,13": 1157.0,
+    "4,14": 778.0,
+    "4,17": 753.0,
+    "5,6": 1427.0,
+    "5,11": 1342.0,
+    "5,12": 773.0,
+    "5,14": 762.0,
+    "5,18": 1139.0,
+    "6,4": 1013.0,
+    "6,5": 1172.0,
+    "6,7": 1458.0,
+    "6,11": 993.0,
+    "6,12": 729.0,
+    "6,18": 615.0,
+    "7,3": 307.0,
+    "7,8": 1577.0,
+    "7,9": 1370.0,
+    "7,15": 425.0,
+    "7,16": 1919.0,
+    "8,3": 1470.0,
+    "8,7": 1706.0,
+    "8,9": 1297.0,
+    "8,15": 1995.0,
+    "8,16": 788.0,
+    "9,3": 941.0,
+    "9,5": 580.0,
+    "9,7": 1013.0,
+    "9,8": 1542.0,
+    "9,10": 1878.0,
+    "9,15": 1349.0,
+    "9,16": 1532.0,
+    "10,1": 1226.0,
+    "10,2": 1784.0,
+    "10,11": 1794.0,
+    "11,5": 1405.0,
+    "11,6": 1005.0,
+    "11,12": 997.0,
+    "11,15": 776.0,
+    "11,18": 1138.0,
+    "12,5": 614.0,
+    "12,6": 884.0,
+    "12,11": 752.0,
+    "12,13": 1453.0,
+    "12,17": 443.0,
+    "12,18": 758.0,
+    "13,0": 1247.0,
+    "13,4": 1317.0,
+    "13,14": 1029.0,
+    "13,17": 1612.0,
+    "13,19": 1751.0,
+    "14,0": 724.0,
+    "14,4": 909.0,
+    "14,13": 931.0,
+    "14,15": 1747.0,
+    "14,17": 1535.0,
+    "15,3": 567.0,
+    "15,7": 409.0,
+    "15,8": 2082.0,
+    "15,9": 1449.0,
+    "15,16": 2173.0,
+    "16,3": 1430.0,
+    "16,7": 1620.0,
+    "16,8": 841.0,
+    "16,9": 1266.0,
+    "16,15": 1864.0,
+    "16,17": 1790.0,
+    "17,0": 955.0,
+    "17,4": 715.0,
+    "17,13": 1667.0,
+    "17,14": 1235.0,
+    "17,18": 1108.0,
+    "18,5": 1001.0,
+    "18,6": 695.0,
+    "18,11": 1096.0,
+    "18,12": 703.0,
+    "18,19": 1360.0
+  },
+  "timings": {
+    "suggest_s": 14.615662083029747,
+    "verify_s": 1.1550093330442905,
+    "partition_s": 0.10655279085040092,
+    "llm_plan_s": 9.52804125007242,
+    "routes_s": 0.5685703749768436,
+    "order_s": 0.00093495799228549
+  },
+  "naive": {
+    "plan": [
+      [
+        0,
+        1,
+        2,
+        3
+      ],
+      [
+        4,
+        5,
+        6,
+        7
+      ],
+      [
+        8,
+        9,
+        10,
+        11
+      ],
+      [
+        12,
+        13,
+        14,
+        15
+      ],
+      [
+        16,
+        17,
+        18,
+        19
+      ]
+    ],
+    "travel_minutes": 376,
+    "day_travel_minutes": [
+      88,
+      64,
+      83,
+      70,
+      71
+    ],
+    "day_visit_minutes": [
+      435,
+      285,
+      360,
+      285,
+      240
+    ],
+    "day_stops": [
+      4,
+      4,
+      4,
+      4,
+      4
+    ],
+    "violations": [
+      "Day 1 has 435 minutes of visits; the limit is 401."
+    ]
+  },
+  "llm": {
+    "plan": [
+      [
+        18,
+        6,
+        4,
+        0
+      ],
+      [
+        2,
+        1,
+        10
+      ],
+      [
+        11,
+        15,
+        7,
+        3
+      ],
+      [
+        12,
+        17,
+        13,
+        19
+      ],
+      [
+        16,
+        8,
+        9,
+        5,
+        14
+      ]
+    ],
+    "travel_minutes": 223,
+    "day_travel_minutes": [
+      39,
+      36,
+      25,
+      64,
+      59
+    ],
+    "day_visit_minutes": [
+      330,
+      390,
+      255,
+      300,
+      330
+    ],
+    "day_stops": [
+      4,
+      3,
+      4,
+      4,
+      5
+    ],
+    "violations": [],
+    "attempts": 2,
+    "failed_attempt_violations": [
+      [
+        "Day 1 has 450 minutes of visits; the limit is 401."
+      ]
+    ]
+  },
+  "aitinera": {
+    "plan": [
+      [
+        17,
+        4,
+        14,
+        0,
+        13
+      ],
+      [
+        2,
+        1,
+        10
+      ],
+      [
+        8,
+        16,
+        9,
+        3,
+        7,
+        15
+      ],
+      [
+        11,
+        6,
+        18,
+        12,
+        5
+      ],
+      [
+        19
+      ]
+    ],
+    "travel_minutes": 201,
+    "day_travel_minutes": [
+      54,
+      36,
+      62,
+      49,
+      0
+    ],
+    "day_visit_minutes": [
+      390,
+      390,
+      375,
+      390,
+      60
+    ],
+    "day_stops": [
+      5,
+      3,
+      6,
+      5,
+      1
+    ],
+    "violations": [],
+    "fell_back_to_naive": false
+  },
+  "aitinera_before_fallback": {
+    "plan": [
+      [
+        17,
+        4,
+        14,
+        0,
+        13
+      ],
+      [
+        2,
+        1,
+        10
+      ],
+      [
+        8,
+        16,
+        9,
+        3,
+        7,
+        15
+      ],
+      [
+        11,
+        6,
+        18,
+        12,
+        5
+      ],
+      [
+        19
+      ]
+    ],
+    "travel_minutes": 201,
+    "day_travel_minutes": [
+      54,
+      36,
+      62,
+      49,
+      0
+    ],
+    "day_visit_minutes": [
+      390,
+      390,
+      375,
+      390,
+      60
+    ],
+    "day_stops": [
+      5,
+      3,
+      6,
+      5,
+      1
+    ],
+    "violations": []
+  }
+}

@@ -1,0 +1,322 @@
+{
+  "query": "Rome",
+  "city": "Rome, Metropolitan City of Rome Capital, Italy",
+  "days": 3,
+  "run_at": "2026-10-19T19:27:59.159339+00:00",
+  "settings": {
+    "gemini_model": "gemini-3.8-flash",
+    "gemini_thinking_level": "low",
+    "attractions_per_day": 4,
+    "candidates_per_day": 6,
+    "max_stops_per_day": 8,
+    "balance_tolerance": 1.25
+  },
+  "cap_minutes": 431.25,
+  "attractions": [
+    {
+      "name": "Colosseum",
+      "visit_minutes": 90,
+      "neighborhood": "Celio",
+      "lat": 41.8902102,
+      "lng": 12.4922309
+    },
+    {
+      "name": "St. Peter's Basilica",
+      "visit_minutes": 120,
+      "neighborhood": "Vatican City",
+      "lat": 41.902166699999995,
+      "lng": 12.4539367
+    },
+    {
+      "name": "Vatican Museums",
+      "visit_minutes": 180,
+      "neighborhood": "Vatican City",
+      "lat": 41.9064878,
+      "lng": 12.4536413
+    },
+    {
+      "name": "Roman Forum",
+      "visit_minutes": 90,
+      "neighborhood": "Campitelli",
+      "lat": 41.892090599999996,
+      "lng": 12.4864378
+    },
+    {
+      "name": "Pantheon",
+      "visit_minutes": 45,
+      "neighborhood": "Pigna",
+      "lat": 41.8986108,
+      "lng": 12.4768729
+    },
+    {
+      "name": "Trevi Fountain",
+      "visit_minutes": 30,
+      "neighborhood": "Trevi",
+      "lat": 41.900932499999996,
+      "lng": 12.483312999999999
+    },
+    {
+      "name": "Piazza Navona",
+      "visit_minutes": 45,
+      "neighborhood": "Parione",
+      "lat": 41.8991328,
+      "lng": 12.4732921
+    },
+    {
+      "name": "Palatine Hill",
+      "visit_minutes": 75,
+      "neighborhood": "Campitelli",
+      "lat": 41.888655899999996,
+      "lng": 12.4875481
+    },
+    {
+      "name": "Castel Sant'Angelo",
+      "visit_minutes": 90,
+      "neighborhood": "Borgo",
+      "lat": 41.9030632,
+      "lng": 12.466275999999999
+    },
+    {
+      "name": "Spanish Steps",
+      "visit_minutes": 30,
+      "neighborhood": "Campo Marzio",
+      "lat": 41.905989999999996,
+      "lng": 12.482775
+    },
+    {
+      "name": "Borghese Gallery and Museum",
+      "visit_minutes": 120,
+      "neighborhood": "Pinciano",
+      "lat": 41.9142103,
+      "lng": 12.4921442
+    },
+    {
+      "name": "Trastevere",
+      "visit_minutes": 120,
+      "neighborhood": "Trastevere",
+      "lat": 41.8848294,
+      "lng": 12.4704017
+    }
+  ],
+  "matrix_elements": 49,
+  "times_s": {
+    "0,1": 2275.0,
+    "0,3": 744.0,
+    "0,7": 857.0,
+    "0,11": 1346.0,
+    "1,2": 1008.0,
+    "1,8": 1278.0,
+    "2,1": 899.0,
+    "2,3": 2724.0,
+    "3,0": 606.0,
+    "3,7": 509.0,
+    "3,11": 1307.0,
+    "4,5": 532.0,
+    "4,6": 302.0,
+    "4,8": 1284.0,
+    "4,9": 980.0,
+    "4,10": 1636.0,
+    "5,4": 511.0,
+    "5,6": 801.0,
+    "5,8": 1669.0,
+    "5,9": 594.0,
+    "5,10": 1209.0,
+    "6,4": 307.0,
+    "6,5": 933.0,
+    "6,7": 1448.0,
+    "6,8": 1024.0,
+    "6,9": 1370.0,
+    "6,10": 1577.0,
+    "7,0": 802.0,
+    "7,3": 366.0,
+    "7,11": 1522.0,
+    "8,4": 1243.0,
+    "8,5": 1771.0,
+    "8,6": 1028.0,
+    "8,9": 1562.0,
+    "8,10": 3067.0,
+    "9,4": 941.0,
+    "9,5": 580.0,
+    "9,6": 1013.0,
+    "9,8": 1878.0,
+    "9,10": 1542.0,
+    "10,4": 1470.0,
+    "10,5": 1031.0,
+    "10,6": 1706.0,
+    "10,8": 2670.0,
+    "10,9": 1297.0,
+    "10,11": 2583.0,
+    "11,0": 1382.0,
+    "11,3": 1312.0,
+    "11,7": 1745.0
+  },
+  "timings": {
+    "suggest_s": 9.197547290939838,
+    "verify_s": 0.8173362500965595,
+    "partition_s": 0.01375654200091958,
+    "llm_plan_s": 7.755121250171214,
+    "routes_s": 0.42581141693517566,
+    "order_s": 0.0005230000242590904
+  },
+  "naive": {
+    "plan": [
+      [
+        0,
+        1,
+        2,
+        3
+      ],
+      [
+        4,
+        5,
+        6,
+        7
+      ],
+      [
+        8,
+        9,
+        10,
+        11
+      ]
+    ],
+    "travel_minutes": 241,
+    "day_travel_minutes": [
+      100,
+      46,
+      95
+    ],
+    "day_visit_minutes": [
+      480,
+      195,
+      360
+    ],
+    "day_stops": [
+      4,
+      4,
+      4
+    ],
+    "violations": [
+      "Day 1 has 480 minutes of visits; the limit is 431."
+    ]
+  },
+  "llm": {
+    "plan": [
+      [
+        2,
+        1,
+        8
+      ],
+      [
+        0,
+        3,
+        7,
+        11
+      ],
+      [
+        6,
+        4,
+        5,
+        9,
+        10
+      ]
+    ],
+    "travel_minutes": 131,
+    "day_travel_minutes": [
+      36,
+      45,
+      50
+    ],
+    "day_visit_minutes": [
+      390,
+      375,
+      270
+    ],
+    "day_stops": [
+      3,
+      4,
+      5
+    ],
+    "violations": [],
+    "attempts": 1,
+    "failed_attempt_violations": []
+  },
+  "aitinera": {
+    "plan": [
+      [
+        7,
+        3,
+        0,
+        11
+      ],
+      [
+        2,
+        1
+      ],
+      [
+        10,
+        9,
+        5,
+        4,
+        6,
+        8
+      ]
+    ],
+    "travel_minutes": 116,
+    "day_travel_minutes": [
+      38,
+      15,
+      63
+    ],
+    "day_visit_minutes": [
+      375,
+      300,
+      360
+    ],
+    "day_stops": [
+      4,
+      2,
+      6
+    ],
+    "violations": [],
+    "fell_back_to_naive": false
+  },
+  "aitinera_before_fallback": {
+    "plan": [
+      [
+        7,
+        3,
+        0,
+        11
+      ],
+      [
+        2,
+        1
+      ],
+      [
+        10,
+        9,
+        5,
+        4,
+        6,
+        8
+      ]
+    ],
+    "travel_minutes": 116,
+    "day_travel_minutes": [
+      38,
+      15,
+      63
+    ],
+    "day_visit_minutes": [
+      375,
+      300,
+      360
+    ],
+    "day_stops": [
+      4,
+      2,
+      6
+    ],
+    "violations": []
+  }
+}

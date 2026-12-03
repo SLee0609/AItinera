@@ -1,0 +1,489 @@
+{
+  "query": "London",
+  "city": "London, UK",
+  "days": 5,
+  "run_at": "2026-10-19T19:29:23.906727+00:00",
+  "settings": {
+    "gemini_model": "gemini-3.8-flash",
+    "gemini_thinking_level": "low",
+    "attractions_per_day": 4,
+    "candidates_per_day": 6,
+    "max_stops_per_day": 8,
+    "balance_tolerance": 1.25
+  },
+  "cap_minutes": 551.25,
+  "attractions": [
+    {
+      "name": "Tower of London",
+      "visit_minutes": 180,
+      "neighborhood": "Tower Hill",
+      "lat": 51.508112399999995,
+      "lng": -0.0759493
+    },
+    {
+      "name": "British Museum",
+      "visit_minutes": 210,
+      "neighborhood": "Bloomsbury",
+      "lat": 51.5194133,
+      "lng": -0.1269566
+    },
+    {
+      "name": "Westminster Abbey",
+      "visit_minutes": 120,
+      "neighborhood": "Westminster",
+      "lat": 51.4993695,
+      "lng": -0.1272993
+    },
+    {
+      "name": "Big Ben",
+      "visit_minutes": 30,
+      "neighborhood": "Westminster",
+      "lat": 51.500729199999995,
+      "lng": -0.12462540000000001
+    },
+    {
+      "name": "Buckingham Palace",
+      "visit_minutes": 60,
+      "neighborhood": "St. James's",
+      "lat": 51.501363999999995,
+      "lng": -0.14189
+    },
+    {
+      "name": "Tower Bridge",
+      "visit_minutes": 75,
+      "neighborhood": "Southwark",
+      "lat": 51.5054564,
+      "lng": -0.07535649999999999
+    },
+    {
+      "name": "St. Paul's Cathedral",
+      "visit_minutes": 120,
+      "neighborhood": "City of London",
+      "lat": 51.5138453,
+      "lng": -0.0983506
+    },
+    {
+      "name": "London Eye",
+      "visit_minutes": 45,
+      "neighborhood": "South Bank",
+      "lat": 51.5031864,
+      "lng": -0.11951919999999999
+    },
+    {
+      "name": "National Gallery",
+      "visit_minutes": 150,
+      "neighborhood": "Trafalgar Square",
+      "lat": 51.508928999999995,
+      "lng": -0.128299
+    },
+    {
+      "name": "Natural History Museum",
+      "visit_minutes": 180,
+      "neighborhood": "South Kensington",
+      "lat": 51.496714999999995,
+      "lng": -0.17636720000000003
+    },
+    {
+      "name": "Victoria and Albert Museum",
+      "visit_minutes": 180,
+      "neighborhood": "South Kensington",
+      "lat": 51.4966392,
+      "lng": -0.17218
+    },
+    {
+      "name": "Tate Modern",
+      "visit_minutes": 150,
+      "neighborhood": "Bankside",
+      "lat": 51.507595300000006,
+      "lng": -0.0993564
+    },
+    {
+      "name": "Borough Market",
+      "visit_minutes": 90,
+      "neighborhood": "Southwark",
+      "lat": 51.505582600000004,
+      "lng": -0.09048080000000001
+    },
+    {
+      "name": "Hyde Park",
+      "visit_minutes": 90,
+      "neighborhood": "Hyde Park",
+      "lat": 51.5073638,
+      "lng": -0.1641135
+    },
+    {
+      "name": "Trafalgar Square",
+      "visit_minutes": 45,
+      "neighborhood": "Charing Cross",
+      "lat": 51.508039,
+      "lng": -0.128069
+    },
+    {
+      "name": "Covent Garden",
+      "visit_minutes": 90,
+      "neighborhood": "Covent Garden",
+      "lat": 51.5116571,
+      "lng": -0.12404359999999999
+    },
+    {
+      "name": "The Shard",
+      "visit_minutes": 60,
+      "neighborhood": "London Bridge",
+      "lat": 51.5045,
+      "lng": -0.0865
+    },
+    {
+      "name": "Kensington Palace",
+      "visit_minutes": 120,
+      "neighborhood": "Kensington",
+      "lat": 51.504975699999996,
+      "lng": -0.187681
+    },
+    {
+      "name": "Science Museum",
+      "visit_minutes": 150,
+      "neighborhood": "South Kensington",
+      "lat": 51.4972216,
+      "lng": -0.1767283
+    },
+    {
+      "name": "Sky Garden",
+      "visit_minutes": 60,
+      "neighborhood": "City of London",
+      "lat": 51.5112422,
+      "lng": -0.08354929999999999
+    }
+  ],
+  "matrix_elements": 84,
+  "times_s": {
+    "0,1": 2385.0,
+    "0,5": 477.0,
+    "0,12": 1218.0,
+    "0,16": 1121.0,
+    "0,19": 808.0,
+    "1,2": 1684.0,
+    "1,8": 1051.0,
+    "1,14": 1118.0,
+    "1,15": 862.0,
+    "2,3": 291.0,
+    "2,4": 942.0,
+    "2,6": 1366.0,
+    "2,7": 799.0,
+    "2,11": 1346.0,
+    "3,2": 276.0,
+    "3,4": 1100.0,
+    "3,6": 1172.0,
+    "3,7": 506.0,
+    "3,11": 1153.0,
+    "4,2": 1046.0,
+    "4,3": 988.0,
+    "4,5": 2117.0,
+    "4,6": 1688.0,
+    "4,7": 1351.0,
+    "4,11": 1670.0,
+    "5,0": 470.0,
+    "5,6": 1557.0,
+    "5,12": 785.0,
+    "5,16": 846.0,
+    "5,19": 1050.0,
+    "6,2": 1336.0,
+    "6,3": 1188.0,
+    "6,4": 1714.0,
+    "6,7": 1438.0,
+    "6,11": 790.0,
+    "7,2": 592.0,
+    "7,3": 501.0,
+    "7,4": 1399.0,
+    "7,6": 1516.0,
+    "7,11": 1156.0,
+    "8,1": 864.0,
+    "8,9": 1486.0,
+    "8,14": 43.0,
+    "8,15": 515.0,
+    "9,10": 303.0,
+    "9,18": 552.0,
+    "10,4": 1405.0,
+    "10,9": 305.0,
+    "10,11": 1752.0,
+    "10,18": 449.0,
+    "11,2": 1361.0,
+    "11,3": 1213.0,
+    "11,4": 1739.0,
+    "11,6": 832.0,
+    "11,7": 1118.0,
+    "11,12": 566.0,
+    "12,0": 1071.0,
+    "12,5": 947.0,
+    "12,13": 2285.0,
+    "12,16": 278.0,
+    "12,19": 842.0,
+    "13,9": 1538.0,
+    "13,14": 1869.0,
+    "13,17": 1527.0,
+    "14,1": 918.0,
+    "14,8": 50.0,
+    "14,15": 606.0,
+    "15,1": 904.0,
+    "15,8": 463.0,
+    "15,14": 514.0,
+    "16,0": 1081.0,
+    "16,5": 835.0,
+    "16,12": 286.0,
+    "16,17": 2885.0,
+    "16,19": 789.0,
+    "17,13": 1592.0,
+    "17,18": 745.0,
+    "18,9": 520.0,
+    "18,10": 432.0,
+    "18,19": 1794.0,
+    "19,0": 769.0,
+    "19,5": 1017.0,
+    "19,12": 718.0,
+    "19,16": 665.0
+  },
+  "timings": {
+    "suggest_s": 13.710928374901414,
+    "verify_s": 1.3193135829642415,
+    "partition_s": 0.052386042196303606,
+    "llm_plan_s": 5.7544882502406836,
+    "routes_s": 2.607680458109826,
+    "order_s": 0.0005822503007948399
+  },
+  "naive": {
+    "plan": [
+      [
+        0,
+        1,
+        2,
+        3
+      ],
+      [
+        4,
+        5,
+        6,
+        7
+      ],
+      [
+        8,
+        9,
+        10,
+        11
+      ],
+      [
+        12,
+        13,
+        14,
+        15
+      ],
+      [
+        16,
+        17,
+        18,
+        19
+      ]
+    ],
+    "travel_minutes": 386,
+    "day_travel_minutes": [
+      73,
+      85,
+      59,
+      79,
+      90
+    ],
+    "day_visit_minutes": [
+      540,
+      300,
+      660,
+      315,
+      390
+    ],
+    "day_stops": [
+      4,
+      4,
+      4,
+      4,
+      4
+    ],
+    "violations": [
+      "Day 3 has 660 minutes of visits; the limit is 551."
+    ]
+  },
+  "llm": {
+    "plan": [
+      [
+        17,
+        13,
+        9,
+        18
+      ],
+      [
+        10,
+        4,
+        2,
+        3,
+        7
+      ],
+      [
+        14,
+        8,
+        15,
+        1
+      ],
+      [
+        6,
+        11,
+        12,
+        16
+      ],
+      [
+        19,
+        0,
+        5
+      ]
+    ],
+    "travel_minutes": 188,
+    "day_travel_minutes": [
+      62,
+      53,
+      25,
+      27,
+      21
+    ],
+    "day_visit_minutes": [
+      540,
+      435,
+      495,
+      420,
+      315
+    ],
+    "day_stops": [
+      4,
+      5,
+      4,
+      4,
+      3
+    ],
+    "violations": [],
+    "attempts": 2,
+    "failed_attempt_violations": [
+      [
+        "Day 1 has 720 minutes of visits; the limit is 551."
+      ]
+    ]
+  },
+  "aitinera": {
+    "plan": [
+      [
+        5,
+        0,
+        19,
+        16,
+        12
+      ],
+      [
+        1,
+        15,
+        8,
+        14
+      ],
+      [
+        6,
+        11,
+        7,
+        3,
+        2,
+        4
+      ],
+      [
+        18,
+        10,
+        9
+      ],
+      [
+        13,
+        17
+      ]
+    ],
+    "travel_minutes": 158,
+    "day_travel_minutes": [
+      37,
+      23,
+      61,
+      12,
+      25
+    ],
+    "day_visit_minutes": [
+      465,
+      495,
+      525,
+      510,
+      210
+    ],
+    "day_stops": [
+      5,
+      4,
+      6,
+      3,
+      2
+    ],
+    "violations": [],
+    "fell_back_to_naive": false
+  },
+  "aitinera_before_fallback": {
+    "plan": [
+      [
+        5,
+        0,
+        19,
+        16,
+        12
+      ],
+      [
+        1,
+        15,
+        8,
+        14
+      ],
+      [
+        6,
+        11,
+        7,
+        3,
+        2,
+        4
+      ],
+      [
+        18,
+        10,
+        9
+      ],
+      [
+        13,
+        17
+      ]
+    ],
+    "travel_minutes": 158,
+    "day_travel_minutes": [
+      37,
+      23,
+      61,
+      12,
+      25
+    ],
+    "day_visit_minutes": [
+      465,
+      495,
+      525,
+      510,
+      210
+    ],
+    "day_stops": [
+      5,
+      4,
+      6,
+      3,
+      2
+    ],
+    "violations": []
+  }
+}

@@ -1,0 +1,315 @@
+{
+  "query": "Barcelona, Spain",
+  "city": "Barcelona, Spain",
+  "days": 3,
+  "run_at": "2026-10-19T19:31:42.315881+00:00",
+  "settings": {
+    "gemini_model": "gemini-3.8-flash",
+    "gemini_thinking_level": "low",
+    "attractions_per_day": 4,
+    "candidates_per_day": 6,
+    "max_stops_per_day": 8,
+    "balance_tolerance": 1.25
+  },
+  "cap_minutes": 412.5,
+  "attractions": [
+    {
+      "name": "Basílica de la Sagrada Família",
+      "visit_minutes": 120,
+      "neighborhood": "Eixample",
+      "lat": 41.4036299,
+      "lng": 2.1743558
+    },
+    {
+      "name": "Park Güell",
+      "visit_minutes": 90,
+      "neighborhood": "Gràcia",
+      "lat": 41.4144948,
+      "lng": 2.1526945
+    },
+    {
+      "name": "Casa Batlló",
+      "visit_minutes": 75,
+      "neighborhood": "Eixample",
+      "lat": 41.3917,
+      "lng": 2.164918
+    },
+    {
+      "name": "Casa Milà",
+      "visit_minutes": 90,
+      "neighborhood": "Eixample",
+      "lat": 41.3952155,
+      "lng": 2.1619024
+    },
+    {
+      "name": "Gothic Quarter",
+      "visit_minutes": 120,
+      "neighborhood": "Ciutat Vella",
+      "lat": 41.3819247,
+      "lng": 2.1773051999999997
+    },
+    {
+      "name": "Mercat de la Boqueria",
+      "visit_minutes": 45,
+      "neighborhood": "El Raval",
+      "lat": 41.3817399,
+      "lng": 2.1715853
+    },
+    {
+      "name": "Barcelona Cathedral",
+      "visit_minutes": 60,
+      "neighborhood": "Gothic Quarter",
+      "lat": 41.383962000000004,
+      "lng": 2.1761991
+    },
+    {
+      "name": "La Rambla",
+      "visit_minutes": 45,
+      "neighborhood": "Ciutat Vella",
+      "lat": 41.3856087,
+      "lng": 2.1698166
+    },
+    {
+      "name": "Palau de la Música Catalana",
+      "visit_minutes": 60,
+      "neighborhood": "Sant Pere, Santa Caterina i la Ribera",
+      "lat": 41.3875752,
+      "lng": 2.1753128
+    },
+    {
+      "name": "Picasso Museum",
+      "visit_minutes": 90,
+      "neighborhood": "El Born",
+      "lat": 41.3852706,
+      "lng": 2.1809472
+    },
+    {
+      "name": "Montjuïc Castle",
+      "visit_minutes": 75,
+      "neighborhood": "Sants-Montjuïc",
+      "lat": 41.362959,
+      "lng": 2.1650636
+    },
+    {
+      "name": "National Art Museum of Catalonia",
+      "visit_minutes": 120,
+      "neighborhood": "Sants-Montjuïc",
+      "lat": 41.3684399,
+      "lng": 2.1535699999999998
+    }
+  ],
+  "matrix_elements": 40,
+  "times_s": {
+    "0,1": 1956.0,
+    "0,2": 866.0,
+    "0,3": 576.0,
+    "1,0": 1824.0,
+    "1,2": 1441.0,
+    "1,3": 1859.0,
+    "2,0": 854.0,
+    "2,1": 1801.0,
+    "2,3": 455.0,
+    "3,0": 600.0,
+    "3,1": 1656.0,
+    "3,2": 401.0,
+    "4,5": 477.0,
+    "4,6": 288.0,
+    "4,8": 560.0,
+    "4,9": 482.0,
+    "5,6": 481.0,
+    "5,7": 408.0,
+    "5,10": 2204.0,
+    "5,11": 1478.0,
+    "6,4": 284.0,
+    "6,7": 571.0,
+    "6,8": 404.0,
+    "6,9": 464.0,
+    "7,5": 371.0,
+    "7,10": 2308.0,
+    "7,11": 1441.0,
+    "8,4": 534.0,
+    "8,6": 411.0,
+    "8,9": 493.0,
+    "9,4": 522.0,
+    "9,6": 499.0,
+    "9,8": 533.0,
+    "9,10": 2784.0,
+    "10,5": 2269.0,
+    "10,7": 2740.0,
+    "10,11": 1524.0,
+    "11,5": 1340.0,
+    "11,7": 1300.0,
+    "11,10": 1501.0
+  },
+  "timings": {
+    "suggest_s": 9.506089875008911,
+    "verify_s": 0.7413120837882161,
+    "partition_s": 0.010797666851431131,
+    "llm_plan_s": 7.388167167082429,
+    "routes_s": 1.3752035000361502,
+    "order_s": 0.00015516718849539757
+  },
+  "naive": {
+    "plan": [
+      [
+        0,
+        1,
+        2,
+        3
+      ],
+      [
+        4,
+        5,
+        6,
+        7
+      ],
+      [
+        8,
+        9,
+        10,
+        11
+      ]
+    ],
+    "travel_minutes": 170,
+    "day_travel_minutes": [
+      65,
+      26,
+      79
+    ],
+    "day_visit_minutes": [
+      375,
+      270,
+      345
+    ],
+    "day_stops": [
+      4,
+      4,
+      4
+    ],
+    "violations": []
+  },
+  "llm": {
+    "plan": [
+      [
+        1,
+        0,
+        3,
+        2
+      ],
+      [
+        8,
+        6,
+        4,
+        9
+      ],
+      [
+        5,
+        7,
+        11,
+        10
+      ]
+    ],
+    "travel_minutes": 123,
+    "day_travel_minutes": [
+      47,
+      20,
+      56
+    ],
+    "day_visit_minutes": [
+      375,
+      330,
+      285
+    ],
+    "day_stops": [
+      4,
+      4,
+      4
+    ],
+    "violations": [],
+    "attempts": 2,
+    "failed_attempt_violations": [
+      [
+        "Day 2 has 420 minutes of visits; the limit is 412."
+      ]
+    ]
+  },
+  "aitinera": {
+    "plan": [
+      [
+        1,
+        2,
+        3,
+        0
+      ],
+      [
+        8,
+        6,
+        4,
+        9
+      ],
+      [
+        10,
+        11,
+        7,
+        5
+      ]
+    ],
+    "travel_minutes": 115,
+    "day_travel_minutes": [
+      42,
+      20,
+      53
+    ],
+    "day_visit_minutes": [
+      375,
+      330,
+      285
+    ],
+    "day_stops": [
+      4,
+      4,
+      4
+    ],
+    "violations": [],
+    "fell_back_to_naive": false
+  },
+  "aitinera_before_fallback": {
+    "plan": [
+      [
+        1,
+        2,
+        3,
+        0
+      ],
+      [
+        8,
+        6,
+        4,
+        9
+      ],
+      [
+        10,
+        11,
+        7,
+        5
+      ]
+    ],
+    "travel_minutes": 115,
+    "day_travel_minutes": [
+      42,
+      20,
+      53
+    ],
+    "day_visit_minutes": [
+      375,
+      330,
+      285
+    ],
+    "day_stops": [
+      4,
+      4,
+      4
+    ],
+    "violations": []
+  }
+}

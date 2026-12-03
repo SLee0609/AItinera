@@ -1,0 +1,155 @@
+{
+  "query": "New York",
+  "city": "New York, NY, USA",
+  "days": 1,
+  "run_at": "2026-10-19T19:29:32.782930+00:00",
+  "settings": {
+    "gemini_model": "gemini-3.8-flash",
+    "gemini_thinking_level": "low",
+    "attractions_per_day": 4,
+    "candidates_per_day": 6,
+    "max_stops_per_day": 8,
+    "balance_tolerance": 1.25
+  },
+  "cap_minutes": 750.0,
+  "attractions": [
+    {
+      "name": "Central Park",
+      "visit_minutes": 150,
+      "neighborhood": "Manhattan",
+      "lat": 40.7825547,
+      "lng": -73.9655834
+    },
+    {
+      "name": "Statue of Liberty National Monument",
+      "visit_minutes": 180,
+      "neighborhood": "New York Harbor",
+      "lat": 40.6892494,
+      "lng": -74.04450039999999
+    },
+    {
+      "name": "Empire State Building",
+      "visit_minutes": 90,
+      "neighborhood": "Midtown",
+      "lat": 40.7484405,
+      "lng": -73.98566439999999
+    },
+    {
+      "name": "The Metropolitan Museum of Art",
+      "visit_minutes": 180,
+      "neighborhood": "Upper East Side",
+      "lat": 40.7794366,
+      "lng": -73.963244
+    }
+  ],
+  "matrix_elements": 12,
+  "times_s": {
+    "0,1": 4894.0,
+    "0,2": 1453.0,
+    "0,3": 519.0,
+    "1,0": 4883.0,
+    "1,2": 4338.0,
+    "1,3": 4713.0,
+    "2,0": 1641.0,
+    "2,1": 4318.0,
+    "2,3": 2281.0,
+    "3,0": 559.0,
+    "3,1": 4788.0,
+    "3,2": 1130.0
+  },
+  "timings": {
+    "suggest_s": 4.067977165803313,
+    "verify_s": 0.5043549579568207,
+    "partition_s": 1.2083910405635834e-06,
+    "llm_plan_s": 3.9502212908118963,
+    "routes_s": 0.3528165421448648,
+    "order_s": 1.9957777112722397e-05
+  },
+  "naive": {
+    "plan": [
+      [
+        0,
+        1,
+        2,
+        3
+      ]
+    ],
+    "travel_minutes": 192,
+    "day_travel_minutes": [
+      192
+    ],
+    "day_visit_minutes": [
+      600
+    ],
+    "day_stops": [
+      4
+    ],
+    "violations": []
+  },
+  "llm": {
+    "plan": [
+      [
+        1,
+        2,
+        0,
+        3
+      ]
+    ],
+    "travel_minutes": 108,
+    "day_travel_minutes": [
+      108
+    ],
+    "day_visit_minutes": [
+      600
+    ],
+    "day_stops": [
+      4
+    ],
+    "violations": [],
+    "attempts": 1,
+    "failed_attempt_violations": []
+  },
+  "aitinera": {
+    "plan": [
+      [
+        0,
+        3,
+        2,
+        1
+      ]
+    ],
+    "travel_minutes": 100,
+    "day_travel_minutes": [
+      100
+    ],
+    "day_visit_minutes": [
+      600
+    ],
+    "day_stops": [
+      4
+    ],
+    "violations": [],
+    "fell_back_to_naive": false
+  },
+  "aitinera_before_fallback": {
+    "plan": [
+      [
+        0,
+        3,
+        2,
+        1
+      ]
+    ],
+    "travel_minutes": 100,
+    "day_travel_minutes": [
+      100
+    ],
+    "day_visit_minutes": [
+      600
+    ],
+    "day_stops": [
+      4
+    ],
+    "violations": []
+  }
+}

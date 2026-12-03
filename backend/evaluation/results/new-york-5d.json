@@ -1,0 +1,499 @@
+{
+  "query": "New York",
+  "city": "New York, NY, USA",
+  "days": 5,
+  "run_at": "2026-10-19T19:30:20.265765+00:00",
+  "settings": {
+    "gemini_model": "gemini-3.8-flash",
+    "gemini_thinking_level": "low",
+    "attractions_per_day": 4,
+    "candidates_per_day": 6,
+    "max_stops_per_day": 8,
+    "balance_tolerance": 1.25
+  },
+  "cap_minutes": 521.25,
+  "attractions": [
+    {
+      "name": "Central Park",
+      "visit_minutes": 180,
+      "neighborhood": "Manhattan",
+      "lat": 40.7825547,
+      "lng": -73.9655834
+    },
+    {
+      "name": "Statue of Liberty National Monument",
+      "visit_minutes": 180,
+      "neighborhood": "New York Harbor",
+      "lat": 40.6892494,
+      "lng": -74.04450039999999
+    },
+    {
+      "name": "The Metropolitan Museum of Art",
+      "visit_minutes": 240,
+      "neighborhood": "Upper East Side",
+      "lat": 40.7794366,
+      "lng": -73.963244
+    },
+    {
+      "name": "Empire State Building",
+      "visit_minutes": 90,
+      "neighborhood": "Midtown Manhattan",
+      "lat": 40.7484405,
+      "lng": -73.98566439999999
+    },
+    {
+      "name": "Times Square",
+      "visit_minutes": 45,
+      "neighborhood": "Midtown Manhattan",
+      "lat": 40.7579747,
+      "lng": -73.9855426
+    },
+    {
+      "name": "Brooklyn Bridge",
+      "visit_minutes": 60,
+      "neighborhood": "Civic Center / DUMBO",
+      "lat": 40.7060855,
+      "lng": -73.9968643
+    },
+    {
+      "name": "The Museum of Modern Art",
+      "visit_minutes": 150,
+      "neighborhood": "Midtown Manhattan",
+      "lat": 40.7614327,
+      "lng": -73.97762159999999
+    },
+    {
+      "name": "National September 11 Memorial & Museum",
+      "visit_minutes": 120,
+      "neighborhood": "Financial District",
+      "lat": 40.7115776,
+      "lng": -74.0133362
+    },
+    {
+      "name": "Top of the Rock",
+      "visit_minutes": 75,
+      "neighborhood": "Midtown Manhattan",
+      "lat": 40.7593495,
+      "lng": -73.9794087
+    },
+    {
+      "name": "The High Line",
+      "visit_minutes": 75,
+      "neighborhood": "Chelsea",
+      "lat": 40.747992499999995,
+      "lng": -74.0047649
+    },
+    {
+      "name": "Grand Central Terminal",
+      "visit_minutes": 45,
+      "neighborhood": "Midtown Manhattan",
+      "lat": 40.752714,
+      "lng": -73.97722689999999
+    },
+    {
+      "name": "American Museum of Natural History",
+      "visit_minutes": 180,
+      "neighborhood": "Upper West Side",
+      "lat": 40.7813241,
+      "lng": -73.9739882
+    },
+    {
+      "name": "Rockefeller Center",
+      "visit_minutes": 60,
+      "neighborhood": "Midtown Manhattan",
+      "lat": 40.7587402,
+      "lng": -73.9786736
+    },
+    {
+      "name": "Ellis Island",
+      "visit_minutes": 150,
+      "neighborhood": "New York Harbor",
+      "lat": 40.6994748,
+      "lng": -74.0395587
+    },
+    {
+      "name": "One World Observatory",
+      "visit_minutes": 90,
+      "neighborhood": "Financial District",
+      "lat": 40.713006199999995,
+      "lng": -74.013173
+    },
+    {
+      "name": "Solomon R. Guggenheim Museum",
+      "visit_minutes": 90,
+      "neighborhood": "Upper East Side",
+      "lat": 40.7829796,
+      "lng": -73.9589706
+    },
+    {
+      "name": "Washington Square Park",
+      "visit_minutes": 60,
+      "neighborhood": "Greenwich Village",
+      "lat": 40.7308838,
+      "lng": -73.997332
+    },
+    {
+      "name": "Chelsea Market",
+      "visit_minutes": 60,
+      "neighborhood": "Chelsea",
+      "lat": 40.7424396,
+      "lng": -74.0061439
+    },
+    {
+      "name": "St. Patrick's Cathedral",
+      "visit_minutes": 45,
+      "neighborhood": "Midtown Manhattan",
+      "lat": 40.758611699999996,
+      "lng": -73.9761953
+    },
+    {
+      "name": "DUMBO",
+      "visit_minutes": 90,
+      "neighborhood": "DUMBO",
+      "lat": 40.7033164,
+      "lng": -73.9881451
+    }
+  ],
+  "matrix_elements": 98,
+  "times_s": {
+    "0,1": 4894.0,
+    "0,2": 519.0,
+    "0,15": 610.0,
+    "1,2": 4713.0,
+    "1,13": 1820.0,
+    "2,0": 559.0,
+    "2,3": 1130.0,
+    "2,15": 495.0,
+    "3,4": 695.0,
+    "3,8": 635.0,
+    "3,9": 1065.0,
+    "3,10": 833.0,
+    "3,12": 676.0,
+    "3,16": 942.0,
+    "3,17": 1290.0,
+    "4,3": 685.0,
+    "4,5": 2056.0,
+    "4,8": 543.0,
+    "4,9": 1137.0,
+    "4,10": 549.0,
+    "4,12": 697.0,
+    "4,16": 1127.0,
+    "4,17": 1063.0,
+    "5,6": 2237.0,
+    "5,7": 1255.0,
+    "5,14": 1370.0,
+    "5,19": 1002.0,
+    "6,7": 1546.0,
+    "6,11": 1514.0,
+    "6,18": 351.0,
+    "7,5": 1429.0,
+    "7,14": 120.0,
+    "7,19": 1277.0,
+    "8,3": 609.0,
+    "8,4": 629.0,
+    "8,6": 380.0,
+    "8,9": 1288.0,
+    "8,10": 537.0,
+    "8,12": 108.0,
+    "8,16": 937.0,
+    "8,17": 1270.0,
+    "9,3": 1320.0,
+    "9,4": 1187.0,
+    "9,8": 1406.0,
+    "9,10": 1570.0,
+    "9,12": 1447.0,
+    "9,16": 1167.0,
+    "9,17": 687.0,
+    "10,3": 693.0,
+    "10,4": 523.0,
+    "10,8": 712.0,
+    "10,9": 1515.0,
+    "10,11": 1515.0,
+    "10,12": 658.0,
+    "10,16": 1199.0,
+    "10,17": 1209.0,
+    "10,18": 543.0,
+    "11,6": 1215.0,
+    "11,18": 1403.0,
+    "12,3": 854.0,
+    "12,4": 663.0,
+    "12,8": 98.0,
+    "12,9": 1330.0,
+    "12,10": 769.0,
+    "12,13": 5758.0,
+    "12,16": 979.0,
+    "12,17": 1312.0,
+    "13,1": 1684.0,
+    "13,7": 2086.0,
+    "13,14": 1999.0,
+    "14,5": 1446.0,
+    "14,7": 115.0,
+    "14,15": 1944.0,
+    "14,19": 1267.0,
+    "15,0": 620.0,
+    "15,2": 433.0,
+    "16,3": 964.0,
+    "16,4": 1158.0,
+    "16,8": 1050.0,
+    "16,9": 1119.0,
+    "16,10": 1214.0,
+    "16,12": 1091.0,
+    "16,14": 928.0,
+    "16,17": 865.0,
+    "17,3": 1329.0,
+    "17,4": 1109.0,
+    "17,8": 1405.0,
+    "17,9": 476.0,
+    "17,10": 1384.0,
+    "17,12": 1506.0,
+    "17,16": 889.0,
+    "17,18": 1386.0,
+    "18,6": 346.0,
+    "18,11": 1455.0,
+    "18,19": 1756.0,
+    "19,5": 1194.0,
+    "19,7": 1329.0,
+    "19,14": 1325.0
+  },
+  "timings": {
+    "suggest_s": 13.872275750152767,
+    "verify_s": 1.259888167027384,
+    "partition_s": 0.06643783394247293,
+    "llm_plan_s": 15.275909750256687,
+    "routes_s": 1.9608035408891737,
+    "order_s": 0.039274957962334156
+  },
+  "naive": {
+    "plan": [
+      [
+        0,
+        1,
+        2,
+        3
+      ],
+      [
+        4,
+        5,
+        6,
+        7
+      ],
+      [
+        8,
+        9,
+        10,
+        11
+      ],
+      [
+        12,
+        13,
+        14,
+        15
+      ],
+      [
+        16,
+        17,
+        18,
+        19
+      ]
+    ],
+    "travel_minutes": 576,
+    "day_travel_minutes": [
+      180,
+      97,
+      72,
+      161,
+      66
+    ],
+    "day_visit_minutes": [
+      690,
+      375,
+      375,
+      390,
+      255
+    ],
+    "day_stops": [
+      4,
+      4,
+      4,
+      4,
+      4
+    ],
+    "violations": [
+      "Day 1 has 690 minutes of visits; the limit is 521."
+    ]
+  },
+  "llm": {
+    "plan": [
+      [
+        1,
+        13,
+        7
+      ],
+      [
+        16,
+        14,
+        5,
+        19
+      ],
+      [
+        17,
+        9,
+        3,
+        4,
+        10,
+        18
+      ],
+      [
+        12,
+        8,
+        6,
+        11
+      ],
+      [
+        15,
+        2,
+        0
+      ]
+    ],
+    "travel_minutes": 230,
+    "day_travel_minutes": [
+      65,
+      56,
+      60,
+      33,
+      16
+    ],
+    "day_visit_minutes": [
+      450,
+      300,
+      360,
+      465,
+      510
+    ],
+    "day_stops": [
+      3,
+      4,
+      6,
+      4,
+      3
+    ],
+    "violations": [],
+    "attempts": 1,
+    "failed_attempt_violations": []
+  },
+  "aitinera": {
+    "plan": [
+      [
+        15,
+        2,
+        0
+      ],
+      [
+        13,
+        1
+      ],
+      [
+        12,
+        8,
+        10,
+        4,
+        3,
+        16,
+        17,
+        9
+      ],
+      [
+        5,
+        19,
+        14,
+        7
+      ],
+      [
+        11,
+        6,
+        18
+      ]
+    ],
+    "travel_minutes": 180,
+    "day_travel_minutes": [
+      16,
+      28,
+      69,
+      41,
+      26
+    ],
+    "day_visit_minutes": [
+      510,
+      330,
+      510,
+      360,
+      375
+    ],
+    "day_stops": [
+      3,
+      2,
+      8,
+      4,
+      3
+    ],
+    "violations": [],
+    "fell_back_to_naive": false
+  },
+  "aitinera_before_fallback": {
+    "plan": [
+      [
+        15,
+        2,
+        0
+      ],
+      [
+        13,
+        1
+      ],
+      [
+        12,
+        8,
+        10,
+        4,
+        3,
+        16,
+        17,
+        9
+      ],
+      [
+        5,
+        19,
+        14,
+        7
+      ],
+      [
+        11,
+        6,
+        18
+      ]
+    ],
+    "travel_minutes": 180,
+    "day_travel_minutes": [
+      16,
+      28,
+      69,
+      41,
+      26
+    ],
+    "day_visit_minutes": [
+      510,
+      330,
+      510,
+      360,
+      375
+    ],
+    "day_stops": [
+      3,
+      2,
+      8,
+      4,
+      3
+    ],
+    "violations": []
+  }
+}

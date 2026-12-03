@@ -1,0 +1,312 @@
+{
+  "query": "Tokyo",
+  "city": "Tokyo, Japan",
+  "days": 3,
+  "run_at": "2026-10-19T19:30:46.531558+00:00",
+  "settings": {
+    "gemini_model": "gemini-3.8-flash",
+    "gemini_thinking_level": "low",
+    "attractions_per_day": 4,
+    "candidates_per_day": 6,
+    "max_stops_per_day": 8,
+    "balance_tolerance": 1.25
+  },
+  "cap_minutes": 425.0,
+  "attractions": [
+    {
+      "name": "Senso-ji",
+      "visit_minutes": 90,
+      "neighborhood": "Asakusa",
+      "lat": 35.7147651,
+      "lng": 139.7966553
+    },
+    {
+      "name": "Meiji Jingu",
+      "visit_minutes": 75,
+      "neighborhood": "Shibuya",
+      "lat": 35.6763976,
+      "lng": 139.6993259
+    },
+    {
+      "name": "Shibuya Crossing",
+      "visit_minutes": 30,
+      "neighborhood": "Shibuya",
+      "lat": 35.659482,
+      "lng": 139.7005596
+    },
+    {
+      "name": "Shinjuku Gyoen National Garden",
+      "visit_minutes": 120,
+      "neighborhood": "Shinjuku",
+      "lat": 35.685176299999995,
+      "lng": 139.7100517
+    },
+    {
+      "name": "Tokyo Skytree",
+      "visit_minutes": 90,
+      "neighborhood": "Osumida",
+      "lat": 35.7100627,
+      "lng": 139.81070040000003
+    },
+    {
+      "name": "Tsukiji Outer Market",
+      "visit_minutes": 90,
+      "neighborhood": "Tsukiji",
+      "lat": 35.6647703,
+      "lng": 139.7702515
+    },
+    {
+      "name": "Tokyo Tower",
+      "visit_minutes": 60,
+      "neighborhood": "Minato",
+      "lat": 35.6585805,
+      "lng": 139.7454329
+    },
+    {
+      "name": "Tokyo National Museum",
+      "visit_minutes": 150,
+      "neighborhood": "Ueno",
+      "lat": 35.7188351,
+      "lng": 139.7765215
+    },
+    {
+      "name": "Ueno Park",
+      "visit_minutes": 90,
+      "neighborhood": "Ueno",
+      "lat": 35.7147557,
+      "lng": 139.7734312
+    },
+    {
+      "name": "Takeshita Street",
+      "visit_minutes": 60,
+      "neighborhood": "Harajuku",
+      "lat": 35.6710335,
+      "lng": 139.7051821
+    },
+    {
+      "name": "Tokyo Imperial Palace",
+      "visit_minutes": 75,
+      "neighborhood": "Chiyoda",
+      "lat": 35.685175,
+      "lng": 139.75279949999998
+    },
+    {
+      "name": "teamLab Planets TOKYO",
+      "visit_minutes": 90,
+      "neighborhood": "Toyosu",
+      "lat": 35.6491207,
+      "lng": 139.7897739
+    }
+  ],
+  "matrix_elements": 41,
+  "times_s": {
+    "0,1": 10160.787913108661,
+    "0,4": 1426.5091264802336,
+    "0,7": 1948.1095043041653,
+    "0,8": 2180.6077011652724,
+    "1,2": 1959.5968129532564,
+    "1,3": 1430.2836251943775,
+    "1,9": 829.1299747921936,
+    "2,1": 1959.5968129532564,
+    "2,3": 3102.281496233212,
+    "2,9": 1404.6705419654731,
+    "3,1": 1430.2836251943775,
+    "3,2": 3102.281496233212,
+    "3,9": 1698.277961638209,
+    "4,0": 1426.5091264802336,
+    "4,5": 6470.5441327820445,
+    "4,7": 3365.735822483091,
+    "4,8": 3541.296484531437,
+    "5,6": 2439.2639779997367,
+    "5,10": 2873.2902292660237,
+    "5,11": 2576.8482404378224,
+    "6,5": 2439.2639779997367,
+    "6,7": 7555.094969672011,
+    "6,10": 3152.3632005080694,
+    "6,11": 4307.760932805895,
+    "7,0": 1948.1095043041653,
+    "7,4": 3365.735822483091,
+    "7,8": 553.8411387829456,
+    "8,0": 2180.6077011652724,
+    "8,4": 3541.296484531437,
+    "8,7": 553.8411387829456,
+    "8,9": 8164.076658148621,
+    "9,1": 829.1299747921936,
+    "9,2": 1404.6705419654731,
+    "9,3": 1698.277961638209,
+    "9,10": 4762.625005399464,
+    "10,5": 2873.2902292660237,
+    "10,6": 3152.3632005080694,
+    "10,11": 5426.877822416818,
+    "11,5": 2576.8482404378224,
+    "11,6": 4307.760932805895,
+    "11,10": 5426.877822416818
+  },
+  "timings": {
+    "suggest_s": 8.506494916975498,
+    "verify_s": 1.1524155838415027,
+    "partition_s": 0.0029130419716238976,
+    "llm_plan_s": 7.145612542051822,
+    "routes_s": 0.1503661246970296,
+    "order_s": 0.00012479210272431374
+  },
+  "naive": {
+    "plan": [
+      [
+        0,
+        1,
+        2,
+        3
+      ],
+      [
+        4,
+        5,
+        6,
+        7
+      ],
+      [
+        8,
+        9,
+        10,
+        11
+      ]
+    ],
+    "travel_minutes": 834,
+    "day_travel_minutes": [
+      254,
+      275,
+      305
+    ],
+    "day_visit_minutes": [
+      315,
+      390,
+      315
+    ],
+    "day_stops": [
+      4,
+      4,
+      4
+    ],
+    "violations": []
+  },
+  "llm": {
+    "plan": [
+      [
+        3,
+        1,
+        9,
+        2
+      ],
+      [
+        7,
+        8,
+        0,
+        4
+      ],
+      [
+        10,
+        6,
+        5,
+        11
+      ]
+    ],
+    "travel_minutes": 267,
+    "day_travel_minutes": [
+      61,
+      69,
+      137
+    ],
+    "day_visit_minutes": [
+      285,
+      420,
+      315
+    ],
+    "day_stops": [
+      4,
+      4,
+      4
+    ],
+    "violations": [],
+    "attempts": 1,
+    "failed_attempt_violations": []
+  },
+  "aitinera": {
+    "plan": [
+      [
+        4,
+        0,
+        7,
+        8
+      ],
+      [
+        2,
+        9,
+        1,
+        3
+      ],
+      [
+        10,
+        6,
+        5,
+        11
+      ]
+    ],
+    "travel_minutes": 263,
+    "day_travel_minutes": [
+      65,
+      61,
+      137
+    ],
+    "day_visit_minutes": [
+      420,
+      285,
+      315
+    ],
+    "day_stops": [
+      4,
+      4,
+      4
+    ],
+    "violations": [],
+    "fell_back_to_naive": false
+  },
+  "aitinera_before_fallback": {
+    "plan": [
+      [
+        4,
+        0,
+        7,
+        8
+      ],
+      [
+        2,
+        9,
+        1,
+        3
+      ],
+      [
+        10,
+        6,
+        5,
+        11
+      ]
+    ],
+    "travel_minutes": 263,
+    "day_travel_minutes": [
+      65,
+      61,
+      137
+    ],
+    "day_visit_minutes": [
+      420,
+      285,
+      315
+    ],
+    "day_stops": [
+      4,
+      4,
+      4
+    ],
+    "violations": []
+  }
+}

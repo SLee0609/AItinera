@@ -1,0 +1,155 @@
+{
+  "query": "Bangkok",
+  "city": "Bangkok, Thailand",
+  "days": 1,
+  "run_at": "2026-10-19T19:33:17.464256+00:00",
+  "settings": {
+    "gemini_model": "gemini-3.8-flash",
+    "gemini_thinking_level": "low",
+    "attractions_per_day": 4,
+    "candidates_per_day": 6,
+    "max_stops_per_day": 8,
+    "balance_tolerance": 1.25
+  },
+  "cap_minutes": 618.75,
+  "attractions": [
+    {
+      "name": "The Grand Palace",
+      "visit_minutes": 150,
+      "neighborhood": "Phra Nakhon",
+      "lat": 13.7498558,
+      "lng": 100.4915765
+    },
+    {
+      "name": "Wat Pho",
+      "visit_minutes": 90,
+      "neighborhood": "Phra Nakhon",
+      "lat": 13.7665279,
+      "lng": 100.5141165
+    },
+    {
+      "name": "Wat Arun Ratchawararam Ratchawaramahawihan",
+      "visit_minutes": 75,
+      "neighborhood": "Bangkok Yai",
+      "lat": 13.743865200000002,
+      "lng": 100.488444
+    },
+    {
+      "name": "Chatuchak Weekend Market",
+      "visit_minutes": 180,
+      "neighborhood": "Chatuchak",
+      "lat": 13.799781,
+      "lng": 100.55042449999999
+    }
+  ],
+  "matrix_elements": 12,
+  "times_s": {
+    "0,1": 2023.0,
+    "0,2": 701.0,
+    "0,3": 3186.0,
+    "1,0": 1642.0,
+    "1,2": 2556.0,
+    "1,3": 2758.0,
+    "2,0": 747.0,
+    "2,1": 2921.0,
+    "2,3": 4073.0,
+    "3,0": 4198.0,
+    "3,1": 3431.0,
+    "3,2": 4018.0
+  },
+  "timings": {
+    "suggest_s": 4.865773833822459,
+    "verify_s": 0.38219566689804196,
+    "partition_s": 2.5830231606960297e-06,
+    "llm_plan_s": 4.291789541952312,
+    "routes_s": 0.2437294996343553,
+    "order_s": 2.112472429871559e-05
+  },
+  "naive": {
+    "plan": [
+      [
+        0,
+        1,
+        2,
+        3
+      ]
+    ],
+    "travel_minutes": 145,
+    "day_travel_minutes": [
+      145
+    ],
+    "day_visit_minutes": [
+      495
+    ],
+    "day_stops": [
+      4
+    ],
+    "violations": []
+  },
+  "llm": {
+    "plan": [
+      [
+        3,
+        0,
+        1,
+        2
+      ]
+    ],
+    "travel_minutes": 147,
+    "day_travel_minutes": [
+      147
+    ],
+    "day_visit_minutes": [
+      495
+    ],
+    "day_stops": [
+      4
+    ],
+    "violations": [],
+    "attempts": 1,
+    "failed_attempt_violations": []
+  },
+  "aitinera": {
+    "plan": [
+      [
+        2,
+        0,
+        1,
+        3
+      ]
+    ],
+    "travel_minutes": 92,
+    "day_travel_minutes": [
+      92
+    ],
+    "day_visit_minutes": [
+      495
+    ],
+    "day_stops": [
+      4
+    ],
+    "violations": [],
+    "fell_back_to_naive": false
+  },
+  "aitinera_before_fallback": {
+    "plan": [
+      [
+        2,
+        0,
+        1,
+        3
+      ]
+    ],
+    "travel_minutes": 92,
+    "day_travel_minutes": [
+      92
+    ],
+    "day_visit_minutes": [
+      495
+    ],
+    "day_stops": [
+      4
+    ],
+    "violations": []
+  }
+}

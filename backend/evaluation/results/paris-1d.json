@@ -1,0 +1,155 @@
+{
+  "query": "Paris",
+  "city": "Paris, France",
+  "days": 1,
+  "run_at": "2026-10-19T19:27:08.516265+00:00",
+  "settings": {
+    "gemini_model": "gemini-3.8-flash",
+    "gemini_thinking_level": "low",
+    "attractions_per_day": 4,
+    "candidates_per_day": 6,
+    "max_stops_per_day": 8,
+    "balance_tolerance": 1.25
+  },
+  "cap_minutes": 525.0,
+  "attractions": [
+    {
+      "name": "Eiffel Tower",
+      "visit_minutes": 120,
+      "neighborhood": "7th Arrondissement",
+      "lat": 48.858370099999995,
+      "lng": 2.2944812999999997
+    },
+    {
+      "name": "Louvre Museum",
+      "visit_minutes": 180,
+      "neighborhood": "1st Arrondissement",
+      "lat": 48.8606111,
+      "lng": 2.337644
+    },
+    {
+      "name": "Cathédrale Notre-Dame de Paris",
+      "visit_minutes": 60,
+      "neighborhood": "Île de la Cité",
+      "lat": 48.85296820000001,
+      "lng": 2.3499021
+    },
+    {
+      "name": "Arc de Triomphe",
+      "visit_minutes": 60,
+      "neighborhood": "8th Arrondissement",
+      "lat": 48.8737917,
+      "lng": 2.2950274999999998
+    }
+  ],
+  "matrix_elements": 12,
+  "times_s": {
+    "0,1": 1468.0,
+    "0,2": 1455.0,
+    "0,3": 1104.0,
+    "1,0": 2093.0,
+    "1,2": 941.0,
+    "1,3": 1161.0,
+    "2,0": 1474.0,
+    "2,1": 1019.0,
+    "2,3": 1607.0,
+    "3,0": 1161.0,
+    "3,1": 1136.0,
+    "3,2": 1596.0
+  },
+  "timings": {
+    "suggest_s": 5.180229458026588,
+    "verify_s": 0.3718166253529489,
+    "partition_s": 5.291774868965149e-06,
+    "llm_plan_s": 5.682518292218447,
+    "routes_s": 0.3393083340488374,
+    "order_s": 0.0001262091100215912
+  },
+  "naive": {
+    "plan": [
+      [
+        0,
+        1,
+        2,
+        3
+      ]
+    ],
+    "travel_minutes": 67,
+    "day_travel_minutes": [
+      67
+    ],
+    "day_visit_minutes": [
+      420
+    ],
+    "day_stops": [
+      4
+    ],
+    "violations": []
+  },
+  "llm": {
+    "plan": [
+      [
+        3,
+        0,
+        1,
+        2
+      ]
+    ],
+    "travel_minutes": 59,
+    "day_travel_minutes": [
+      59
+    ],
+    "day_visit_minutes": [
+      420
+    ],
+    "day_stops": [
+      4
+    ],
+    "violations": [],
+    "attempts": 1,
+    "failed_attempt_violations": []
+  },
+  "aitinera": {
+    "plan": [
+      [
+        0,
+        3,
+        1,
+        2
+      ]
+    ],
+    "travel_minutes": 53,
+    "day_travel_minutes": [
+      53
+    ],
+    "day_visit_minutes": [
+      420
+    ],
+    "day_stops": [
+      4
+    ],
+    "violations": [],
+    "fell_back_to_naive": false
+  },
+  "aitinera_before_fallback": {
+    "plan": [
+      [
+        0,
+        3,
+        1,
+        2
+      ]
+    ],
+    "travel_minutes": 53,
+    "day_travel_minutes": [
+      53
+    ],
+    "day_visit_minutes": [
+      420
+    ],
+    "day_stops": [
+      4
+    ],
+    "violations": []
+  }
+}

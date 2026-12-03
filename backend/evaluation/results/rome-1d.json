@@ -1,0 +1,155 @@
+{
+  "query": "Rome",
+  "city": "Rome, Metropolitan City of Rome Capital, Italy",
+  "days": 1,
+  "run_at": "2026-10-19T19:27:40.948402+00:00",
+  "settings": {
+    "gemini_model": "gemini-3.8-flash",
+    "gemini_thinking_level": "low",
+    "attractions_per_day": 4,
+    "candidates_per_day": 6,
+    "max_stops_per_day": 8,
+    "balance_tolerance": 1.25
+  },
+  "cap_minutes": 393.75,
+  "attractions": [
+    {
+      "name": "Colosseum",
+      "visit_minutes": 120,
+      "neighborhood": "Celio",
+      "lat": 41.8902102,
+      "lng": 12.4922309
+    },
+    {
+      "name": "St. Peter's Basilica",
+      "visit_minutes": 120,
+      "neighborhood": "Vatican City",
+      "lat": 41.902166699999995,
+      "lng": 12.4539367
+    },
+    {
+      "name": "Pantheon",
+      "visit_minutes": 45,
+      "neighborhood": "Pigna",
+      "lat": 41.8986108,
+      "lng": 12.4768729
+    },
+    {
+      "name": "Trevi Fountain",
+      "visit_minutes": 30,
+      "neighborhood": "Trevi",
+      "lat": 41.900932499999996,
+      "lng": 12.483312999999999
+    }
+  ],
+  "matrix_elements": 12,
+  "times_s": {
+    "0,1": 2275.0,
+    "0,2": 1280.0,
+    "0,3": 1292.0,
+    "1,0": 2534.0,
+    "1,2": 1701.0,
+    "1,3": 2320.0,
+    "2,0": 1349.0,
+    "2,1": 1616.0,
+    "2,3": 532.0,
+    "3,0": 1286.0,
+    "3,1": 1800.0,
+    "3,2": 511.0
+  },
+  "timings": {
+    "suggest_s": 4.925246124621481,
+    "verify_s": 0.4197494173422456,
+    "partition_s": 2.2919848561286926e-06,
+    "llm_plan_s": 3.6802261671982706,
+    "routes_s": 0.36194562539458275,
+    "order_s": 2.237502485513687e-05
+  },
+  "naive": {
+    "plan": [
+      [
+        0,
+        1,
+        2,
+        3
+      ]
+    ],
+    "travel_minutes": 75,
+    "day_travel_minutes": [
+      75
+    ],
+    "day_visit_minutes": [
+      315
+    ],
+    "day_stops": [
+      4
+    ],
+    "violations": []
+  },
+  "llm": {
+    "plan": [
+      [
+        0,
+        3,
+        2,
+        1
+      ]
+    ],
+    "travel_minutes": 58,
+    "day_travel_minutes": [
+      58
+    ],
+    "day_visit_minutes": [
+      315
+    ],
+    "day_stops": [
+      4
+    ],
+    "violations": [],
+    "attempts": 1,
+    "failed_attempt_violations": []
+  },
+  "aitinera": {
+    "plan": [
+      [
+        0,
+        3,
+        2,
+        1
+      ]
+    ],
+    "travel_minutes": 58,
+    "day_travel_minutes": [
+      58
+    ],
+    "day_visit_minutes": [
+      315
+    ],
+    "day_stops": [
+      4
+    ],
+    "violations": [],
+    "fell_back_to_naive": false
+  },
+  "aitinera_before_fallback": {
+    "plan": [
+      [
+        0,
+        3,
+        2,
+        1
+      ]
+    ],
+    "travel_minutes": 58,
+    "day_travel_minutes": [
+      58
+    ],
+    "day_visit_minutes": [
+      315
+    ],
+    "day_stops": [
+      4
+    ],
+    "violations": []
+  }
+}

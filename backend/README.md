@@ -149,7 +149,3 @@ The backend is the Vercel project **aitinera-api**, deployed at https://aitinera
 
 - Health check: `https://aitinera-api.vercel.app/api/health`.
 - The frontend forwards `/api/*` to this URL through a rewrite in `frontend/vercel.json`, so the browser only talks to the frontend's own domain and no CORS setup is needed in production. If the backend URL changes, update that rewrite.
-
-## Cost per request
-
-At first paid-tier prices, after the free monthly allowances: about **$0.02 + $0.115 × days**. That's $0.37 for 3 days and $0.83 for 7 days. Most of it is Place Details and transit matrix elements. The free allowances cover roughly 200 three-day trips a month. To cap spend, set per-API quotas and a budget alert in Google Cloud, and a rate-limit rule for `/api/itinerary` in Vercel Firewall.

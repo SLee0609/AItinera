@@ -1,0 +1,320 @@
+{
+  "query": "Istanbul",
+  "city": "Istanbul, İstanbul, Türkiye",
+  "days": 3,
+  "run_at": "2026-10-19T19:31:47.568071+00:00",
+  "settings": {
+    "gemini_model": "gemini-3.8-flash",
+    "gemini_thinking_level": "low",
+    "attractions_per_day": 4,
+    "candidates_per_day": 6,
+    "max_stops_per_day": 8,
+    "balance_tolerance": 1.25
+  },
+  "cap_minutes": 443.75,
+  "attractions": [
+    {
+      "name": "Hagia Sophia",
+      "visit_minutes": 90,
+      "neighborhood": "Sultanahmet",
+      "lat": 41.008583,
+      "lng": 28.980175000000003
+    },
+    {
+      "name": "Topkapi Palace Museum",
+      "visit_minutes": 180,
+      "neighborhood": "Sultanahmet",
+      "lat": 41.0115195,
+      "lng": 28.983378899999995
+    },
+    {
+      "name": "Blue Mosque",
+      "visit_minutes": 45,
+      "neighborhood": "Sultanahmet",
+      "lat": 41.0054096,
+      "lng": 28.9768138
+    },
+    {
+      "name": "Basilica Cistern",
+      "visit_minutes": 60,
+      "neighborhood": "Sultanahmet",
+      "lat": 41.00838400000001,
+      "lng": 28.977877999999997
+    },
+    {
+      "name": "Grand Bazaar",
+      "visit_minutes": 120,
+      "neighborhood": "Beyazıt",
+      "lat": 41.0106848,
+      "lng": 28.968068100000004
+    },
+    {
+      "name": "Galata Tower",
+      "visit_minutes": 60,
+      "neighborhood": "Beyoğlu",
+      "lat": 41.025569,
+      "lng": 28.974128600000004
+    },
+    {
+      "name": "Dolmabahçe Palace",
+      "visit_minutes": 120,
+      "neighborhood": "Beşiktaş",
+      "lat": 41.039164299999996,
+      "lng": 29.000459400000004
+    },
+    {
+      "name": "Süleymaniye Mosque",
+      "visit_minutes": 60,
+      "neighborhood": "Fatih",
+      "lat": 41.016047,
+      "lng": 28.9639711
+    },
+    {
+      "name": "Spice Bazaar",
+      "visit_minutes": 60,
+      "neighborhood": "Eminönü",
+      "lat": 41.012712799999996,
+      "lng": 28.967406999999998
+    },
+    {
+      "name": "Istiklal Street",
+      "visit_minutes": 90,
+      "neighborhood": "Beyoğlu",
+      "lat": 41.0337874,
+      "lng": 28.9779527
+    },
+    {
+      "name": "Istanbul Archaeology Museums",
+      "visit_minutes": 120,
+      "neighborhood": "Sultanahmet",
+      "lat": 41.0116855,
+      "lng": 28.9813305
+    },
+    {
+      "name": "Chora Church",
+      "visit_minutes": 60,
+      "neighborhood": "Edirnekapı",
+      "lat": 41.031205,
+      "lng": 28.939188299999994
+    }
+  ],
+  "matrix_elements": 49,
+  "times_s": {
+    "0,1": 399.0,
+    "0,10": 586.0,
+    "1,0": 369.0,
+    "1,2": 767.0,
+    "1,10": 829.0,
+    "2,3": 364.0,
+    "2,4": 833.0,
+    "2,7": 1372.0,
+    "2,8": 967.0,
+    "2,11": 2307.0,
+    "3,2": 373.0,
+    "3,4": 715.0,
+    "3,7": 1254.0,
+    "3,8": 849.0,
+    "3,11": 2194.0,
+    "4,2": 834.0,
+    "4,3": 703.0,
+    "4,5": 1755.0,
+    "4,7": 771.0,
+    "4,8": 214.0,
+    "4,11": 1670.0,
+    "5,6": 1563.0,
+    "5,9": 837.0,
+    "6,5": 1495.0,
+    "6,7": 1907.0,
+    "6,9": 2081.0,
+    "7,2": 1341.0,
+    "7,3": 1210.0,
+    "7,4": 765.0,
+    "7,8": 638.0,
+    "7,11": 1510.0,
+    "8,2": 966.0,
+    "8,3": 834.0,
+    "8,4": 214.0,
+    "8,7": 655.0,
+    "8,9": 1555.0,
+    "8,11": 1650.0,
+    "9,5": 874.0,
+    "9,6": 1475.0,
+    "9,10": 1743.0,
+    "10,0": 473.0,
+    "10,1": 872.0,
+    "10,11": 2170.0,
+    "11,2": 2452.0,
+    "11,3": 2321.0,
+    "11,4": 1767.0,
+    "11,5": 1689.0,
+    "11,7": 1606.0,
+    "11,8": 1713.0
+  },
+  "timings": {
+    "suggest_s": 9.319631374906749,
+    "verify_s": 0.7451290828175843,
+    "partition_s": 0.011416374705731869,
+    "llm_plan_s": 7.13683862471953,
+    "routes_s": 1.3520146659575403,
+    "order_s": 0.0020837499760091305
+  },
+  "naive": {
+    "plan": [
+      [
+        0,
+        1,
+        2,
+        3
+      ],
+      [
+        4,
+        5,
+        6,
+        7
+      ],
+      [
+        8,
+        9,
+        10,
+        11
+      ]
+    ],
+    "travel_minutes": 204,
+    "day_travel_minutes": [
+      26,
+      87,
+      91
+    ],
+    "day_visit_minutes": [
+      375,
+      360,
+      330
+    ],
+    "day_stops": [
+      4,
+      4,
+      4
+    ],
+    "violations": []
+  },
+  "llm": {
+    "plan": [
+      [
+        10,
+        1,
+        0
+      ],
+      [
+        2,
+        3,
+        4,
+        7,
+        8
+      ],
+      [
+        11,
+        5,
+        9,
+        6
+      ]
+    ],
+    "travel_minutes": 130,
+    "day_travel_minutes": [
+      21,
+      42,
+      67
+    ],
+    "day_visit_minutes": [
+      390,
+      345,
+      330
+    ],
+    "day_stops": [
+      3,
+      5,
+      4
+    ],
+    "violations": [],
+    "attempts": 1,
+    "failed_attempt_violations": []
+  },
+  "aitinera": {
+    "plan": [
+      [
+        10,
+        0,
+        1
+      ],
+      [
+        2,
+        3,
+        4,
+        8,
+        7,
+        11
+      ],
+      [
+        5,
+        9,
+        6
+      ]
+    ],
+    "travel_minutes": 112,
+    "day_travel_minutes": [
+      15,
+      58,
+      39
+    ],
+    "day_visit_minutes": [
+      390,
+      405,
+      270
+    ],
+    "day_stops": [
+      3,
+      6,
+      3
+    ],
+    "violations": [],
+    "fell_back_to_naive": false
+  },
+  "aitinera_before_fallback": {
+    "plan": [
+      [
+        10,
+        0,
+        1
+      ],
+      [
+        2,
+        3,
+        4,
+        8,
+        7,
+        11
+      ],
+      [
+        5,
+        9,
+        6
+      ]
+    ],
+    "travel_minutes": 112,
+    "day_travel_minutes": [
+      15,
+      58,
+      39
+    ],
+    "day_visit_minutes": [
+      390,
+      405,
+      270
+    ],
+    "day_stops": [
+      3,
+      6,
+      3
+    ],
+    "violations": []
+  }
+}

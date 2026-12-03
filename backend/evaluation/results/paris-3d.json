@@ -1,0 +1,333 @@
+{
+  "query": "Paris",
+  "city": "Paris, France",
+  "days": 3,
+  "run_at": "2026-10-19T19:23:20.626989+00:00",
+  "settings": {
+    "gemini_model": "gemini-3.8-flash",
+    "gemini_thinking_level": "low",
+    "attractions_per_day": 4,
+    "candidates_per_day": 6,
+    "max_stops_per_day": 8,
+    "balance_tolerance": 1.25
+  },
+  "cap_minutes": 556.25,
+  "attractions": [
+    {
+      "name": "Eiffel Tower",
+      "visit_minutes": 120,
+      "neighborhood": "7th Arrondissement",
+      "lat": 48.858370099999995,
+      "lng": 2.2944812999999997
+    },
+    {
+      "name": "Louvre Museum",
+      "visit_minutes": 240,
+      "neighborhood": "1st Arrondissement",
+      "lat": 48.8606111,
+      "lng": 2.337644
+    },
+    {
+      "name": "Cathédrale Notre-Dame de Paris",
+      "visit_minutes": 60,
+      "neighborhood": "Île de la Cité",
+      "lat": 48.85296820000001,
+      "lng": 2.3499021
+    },
+    {
+      "name": "Musée d'Orsay",
+      "visit_minutes": 150,
+      "neighborhood": "7th Arrondissement",
+      "lat": 48.859961399999996,
+      "lng": 2.3265614
+    },
+    {
+      "name": "Arc de Triomphe",
+      "visit_minutes": 60,
+      "neighborhood": "8th Arrondissement",
+      "lat": 48.8737917,
+      "lng": 2.2950274999999998
+    },
+    {
+      "name": "Sacré-Cœur",
+      "visit_minutes": 60,
+      "neighborhood": "Montmartre",
+      "lat": 48.886704599999995,
+      "lng": 2.3431043
+    },
+    {
+      "name": "Palace of Versailles",
+      "visit_minutes": 300,
+      "neighborhood": "Versailles",
+      "lat": 48.8048649,
+      "lng": 2.1203554
+    },
+    {
+      "name": "Sainte-Chapelle",
+      "visit_minutes": 45,
+      "neighborhood": "Île de la Cité",
+      "lat": 48.855374999999995,
+      "lng": 2.3449609
+    },
+    {
+      "name": "Jardin du Luxembourg",
+      "visit_minutes": 60,
+      "neighborhood": "6th Arrondissement",
+      "lat": 48.8466144,
+      "lng": 2.3363309
+    },
+    {
+      "name": "Place des Vosges",
+      "visit_minutes": 45,
+      "neighborhood": "Le Marais",
+      "lat": 48.8554892,
+      "lng": 2.3664003
+    },
+    {
+      "name": "Centre Pompidou",
+      "visit_minutes": 120,
+      "neighborhood": "Beaubourg",
+      "lat": 48.8608316,
+      "lng": 2.3517012
+    },
+    {
+      "name": "Panthéon",
+      "visit_minutes": 75,
+      "neighborhood": "Latin Quarter",
+      "lat": 48.846221799999995,
+      "lng": 2.3464138
+    }
+  ],
+  "matrix_elements": 60,
+  "times_s": {
+    "0,1": 1468.0,
+    "0,3": 1091.0,
+    "0,4": 1104.0,
+    "0,9": 2491.0,
+    "0,10": 1874.0,
+    "1,2": 941.0,
+    "1,5": 2373.0,
+    "1,7": 692.0,
+    "1,8": 1460.0,
+    "1,11": 1491.0,
+    "2,1": 1019.0,
+    "2,3": 702.0,
+    "2,5": 1978.0,
+    "2,7": 495.0,
+    "2,8": 838.0,
+    "2,11": 899.0,
+    "3,0": 1125.0,
+    "3,4": 1290.0,
+    "3,9": 1593.0,
+    "3,10": 1152.0,
+    "4,0": 1161.0,
+    "4,3": 1709.0,
+    "4,5": 1906.0,
+    "4,9": 1728.0,
+    "4,10": 1493.0,
+    "5,1": 2049.0,
+    "5,2": 1692.0,
+    "5,4": 1831.0,
+    "5,6": 5037.0,
+    "5,7": 1854.0,
+    "5,8": 2300.0,
+    "5,11": 2258.0,
+    "6,7": 3244.0,
+    "6,8": 4114.0,
+    "7,1": 815.0,
+    "7,2": 501.0,
+    "7,5": 1874.0,
+    "7,8": 849.0,
+    "7,11": 988.0,
+    "8,1": 1330.0,
+    "8,2": 873.0,
+    "8,5": 2380.0,
+    "8,7": 965.0,
+    "8,9": 1904.0,
+    "8,11": 661.0,
+    "9,0": 2478.0,
+    "9,3": 1822.0,
+    "9,4": 1761.0,
+    "9,10": 1141.0,
+    "10,0": 2424.0,
+    "10,1": 778.0,
+    "10,3": 1481.0,
+    "10,4": 1501.0,
+    "10,9": 721.0,
+    "10,11": 1321.0,
+    "11,1": 1448.0,
+    "11,2": 954.0,
+    "11,5": 2544.0,
+    "11,7": 930.0,
+    "11,8": 717.0
+  },
+  "timings": {
+    "suggest_s": 10.938465209212154,
+    "verify_s": 0.7513652080669999,
+    "partition_s": 0.021697333082556725,
+    "llm_plan_s": 13.722914167214185,
+    "routes_s": 2.3139104577712715,
+    "order_s": 0.0021735839545726776
+  },
+  "naive": {
+    "plan": [
+      [
+        0,
+        1,
+        2,
+        3
+      ],
+      [
+        4,
+        5,
+        6,
+        7
+      ],
+      [
+        8,
+        9,
+        10,
+        11
+      ]
+    ],
+    "travel_minutes": 295,
+    "day_travel_minutes": [
+      52,
+      170,
+      73
+    ],
+    "day_visit_minutes": [
+      570,
+      465,
+      300
+    ],
+    "day_stops": [
+      4,
+      4,
+      4
+    ],
+    "violations": [
+      "Day 1 has 570 minutes of visits; the limit is 556."
+    ]
+  },
+  "llm": {
+    "plan": [
+      [
+        5,
+        4,
+        0,
+        3
+      ],
+      [
+        6,
+        8,
+        11
+      ],
+      [
+        9,
+        10,
+        1,
+        7,
+        2
+      ]
+    ],
+    "travel_minutes": 200,
+    "day_travel_minutes": [
+      68,
+      80,
+      52
+    ],
+    "day_visit_minutes": [
+      390,
+      435,
+      510
+    ],
+    "day_stops": [
+      4,
+      3,
+      5
+    ],
+    "violations": [],
+    "attempts": 1,
+    "failed_attempt_violations": []
+  },
+  "aitinera": {
+    "plan": [
+      [
+        4,
+        0,
+        3,
+        10,
+        9
+      ],
+      [
+        5,
+        1,
+        7,
+        2,
+        8,
+        11
+      ],
+      [
+        6
+      ]
+    ],
+    "travel_minutes": 147,
+    "day_travel_minutes": [
+      68,
+      79,
+      0
+    ],
+    "day_visit_minutes": [
+      495,
+      540,
+      300
+    ],
+    "day_stops": [
+      5,
+      6,
+      1
+    ],
+    "violations": [],
+    "fell_back_to_naive": false
+  },
+  "aitinera_before_fallback": {
+    "plan": [
+      [
+        4,
+        0,
+        3,
+        10,
+        9
+      ],
+      [
+        5,
+        1,
+        7,
+        2,
+        8,
+        11
+      ],
+      [
+        6
+      ]
+    ],
+    "travel_minutes": 147,
+    "day_travel_minutes": [
+      68,
+      79,
+      0
+    ],
+    "day_visit_minutes": [
+      495,
+      540,
+      300
+    ],
+    "day_stops": [
+      5,
+      6,
+      1
+    ],
+    "violations": []
+  }
+}

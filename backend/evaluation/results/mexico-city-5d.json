@@ -1,0 +1,498 @@
+{
+  "query": "Mexico City",
+  "city": "Mexico City, CDMX, Mexico",
+  "days": 5,
+  "run_at": "2026-10-19T19:33:07.679822+00:00",
+  "settings": {
+    "gemini_model": "gemini-3.8-flash",
+    "gemini_thinking_level": "low",
+    "attractions_per_day": 4,
+    "candidates_per_day": 6,
+    "max_stops_per_day": 8,
+    "balance_tolerance": 1.25
+  },
+  "cap_minutes": 532.5,
+  "attractions": [
+    {
+      "name": "National Museum of Anthropology",
+      "visit_minutes": 240,
+      "neighborhood": "Bosque de Chapultepec",
+      "lat": 19.426003200000004,
+      "lng": -99.1862786
+    },
+    {
+      "name": "Teotihuacan",
+      "visit_minutes": 300,
+      "neighborhood": "Teotihuacan",
+      "lat": 19.4118431,
+      "lng": -99.1675515
+    },
+    {
+      "name": "Palacio de Bellas Artes",
+      "visit_minutes": 90,
+      "neighborhood": "Centro Histórico",
+      "lat": 19.4352,
+      "lng": -99.1412
+    },
+    {
+      "name": "Frida Kahlo Museum",
+      "visit_minutes": 120,
+      "neighborhood": "Coyoacán",
+      "lat": 19.3551806,
+      "lng": -99.1624636
+    },
+    {
+      "name": "Zócalo",
+      "visit_minutes": 60,
+      "neighborhood": "Centro Histórico",
+      "lat": 19.433400499999998,
+      "lng": -99.13325329999999
+    },
+    {
+      "name": "Chapultepec Castle",
+      "visit_minutes": 150,
+      "neighborhood": "Bosque de Chapultepec",
+      "lat": 19.4204397,
+      "lng": -99.181935
+    },
+    {
+      "name": "Templo Mayor Museum",
+      "visit_minutes": 120,
+      "neighborhood": "Centro Histórico",
+      "lat": 19.434603799999998,
+      "lng": -99.13188099999999
+    },
+    {
+      "name": "Metropolitan Cathedral",
+      "visit_minutes": 60,
+      "neighborhood": "Centro Histórico",
+      "lat": 19.4343942,
+      "lng": -99.13308239999999
+    },
+    {
+      "name": "Bosque de Chapultepec",
+      "visit_minutes": 120,
+      "neighborhood": "Bosque de Chapultepec",
+      "lat": 19.4194815,
+      "lng": -99.18945579999999
+    },
+    {
+      "name": "Basilica of Our Lady of Guadalupe",
+      "visit_minutes": 120,
+      "neighborhood": "Villa de Guadalupe",
+      "lat": 19.4847584,
+      "lng": -99.1178893
+    },
+    {
+      "name": "Museo Soumaya",
+      "visit_minutes": 120,
+      "neighborhood": "Polanco",
+      "lat": 19.4406926,
+      "lng": -99.2047001
+    },
+    {
+      "name": "National Palace",
+      "visit_minutes": 90,
+      "neighborhood": "Centro Histórico",
+      "lat": 19.4328868,
+      "lng": -99.1313531
+    },
+    {
+      "name": "Paseo de la Reforma",
+      "visit_minutes": 60,
+      "neighborhood": "Cuauhtémoc",
+      "lat": 19.4259699,
+      "lng": -99.193699
+    },
+    {
+      "name": "The Angel of Independence",
+      "visit_minutes": 30,
+      "neighborhood": "Juárez",
+      "lat": 19.426996199999998,
+      "lng": -99.16766229999999
+    },
+    {
+      "name": "Parque México",
+      "visit_minutes": 60,
+      "neighborhood": "Condesa",
+      "lat": 19.4122631,
+      "lng": -99.1695776
+    },
+    {
+      "name": "Mercado de San Juan",
+      "visit_minutes": 60,
+      "neighborhood": "Centro Histórico",
+      "lat": 19.4299708,
+      "lng": -99.1446309
+    },
+    {
+      "name": "Coyoacán Central Square",
+      "visit_minutes": 90,
+      "neighborhood": "Coyoacán",
+      "lat": 19.3493213,
+      "lng": -99.1634409
+    },
+    {
+      "name": "Museo Anahuacalli",
+      "visit_minutes": 90,
+      "neighborhood": "San Pablo Tepetlapa",
+      "lat": 19.3231754,
+      "lng": -99.1439285
+    },
+    {
+      "name": "Museo de Arte Moderno",
+      "visit_minutes": 90,
+      "neighborhood": "Bosque de Chapultepec",
+      "lat": 19.423004199999998,
+      "lng": -99.179689
+    },
+    {
+      "name": "Monumento a la Revolución",
+      "visit_minutes": 60,
+      "neighborhood": "Tabacalera",
+      "lat": 19.4361328,
+      "lng": -99.154658
+    }
+  ],
+  "matrix_elements": 93,
+  "times_s": {
+    "0,1": 1354.0,
+    "0,5": 1162.0,
+    "0,8": 1329.0,
+    "1,2": 1533.0,
+    "1,9": 2990.0,
+    "1,14": 226.0,
+    "2,3": 2696.0,
+    "2,10": 1992.0,
+    "2,12": 1460.0,
+    "2,13": 1335.0,
+    "2,15": 642.0,
+    "2,18": 1731.0,
+    "2,19": 719.0,
+    "3,16": 446.0,
+    "3,17": 2107.0,
+    "4,5": 2247.0,
+    "4,6": 202.0,
+    "4,7": 128.0,
+    "4,9": 1999.0,
+    "4,11": 185.0,
+    "5,0": 1191.0,
+    "5,6": 2278.0,
+    "5,8": 1659.0,
+    "6,2": 420.0,
+    "6,4": 197.0,
+    "6,7": 325.0,
+    "6,9": 1802.0,
+    "6,11": 125.0,
+    "7,4": 123.0,
+    "7,6": 325.0,
+    "7,9": 1982.0,
+    "7,11": 309.0,
+    "8,0": 1336.0,
+    "8,5": 1660.0,
+    "8,9": 4143.0,
+    "9,4": 2472.0,
+    "9,6": 1850.0,
+    "9,7": 1763.0,
+    "9,10": 3398.0,
+    "9,11": 1833.0,
+    "10,0": 2134.0,
+    "10,2": 2027.0,
+    "10,11": 2242.0,
+    "10,12": 1427.0,
+    "10,13": 1921.0,
+    "10,15": 2520.0,
+    "10,18": 1738.0,
+    "10,19": 1676.0,
+    "11,4": 185.0,
+    "11,6": 129.0,
+    "11,7": 313.0,
+    "11,9": 1790.0,
+    "12,2": 1397.0,
+    "12,10": 1167.0,
+    "12,13": 718.0,
+    "12,14": 1429.0,
+    "12,15": 1648.0,
+    "12,18": 481.0,
+    "12,19": 1453.0,
+    "13,2": 1292.0,
+    "13,10": 2310.0,
+    "13,12": 883.0,
+    "13,14": 1393.0,
+    "13,15": 1178.0,
+    "13,18": 669.0,
+    "13,19": 851.0,
+    "14,1": 221.0,
+    "14,15": 1855.0,
+    "14,18": 1544.0,
+    "15,2": 618.0,
+    "15,10": 2352.0,
+    "15,12": 1825.0,
+    "15,13": 1287.0,
+    "15,18": 1562.0,
+    "15,19": 946.0,
+    "16,3": 592.0,
+    "16,17": 1503.0,
+    "17,3": 2219.0,
+    "17,16": 1421.0,
+    "17,18": 3998.0,
+    "18,2": 1603.0,
+    "18,5": 943.0,
+    "18,10": 1843.0,
+    "18,12": 603.0,
+    "18,13": 607.0,
+    "18,15": 1491.0,
+    "18,19": 1342.0,
+    "19,2": 698.0,
+    "19,10": 1925.0,
+    "19,12": 1821.0,
+    "19,13": 933.0,
+    "19,15": 889.0,
+    "19,18": 1329.0
+  },
+  "timings": {
+    "suggest_s": 11.885358250234276,
+    "verify_s": 1.3584995423443615,
+    "partition_s": 0.0703088752925396,
+    "llm_plan_s": 5.671850875020027,
+    "routes_s": 0.5490032089874148,
+    "order_s": 0.00536695821210742
+  },
+  "naive": {
+    "plan": [
+      [
+        0,
+        1,
+        2,
+        3
+      ],
+      [
+        4,
+        5,
+        6,
+        7
+      ],
+      [
+        8,
+        9,
+        10,
+        11
+      ],
+      [
+        12,
+        13,
+        14,
+        15
+      ],
+      [
+        16,
+        17,
+        18,
+        19
+      ]
+    ],
+    "travel_minutes": 517,
+    "day_travel_minutes": [
+      94,
+      80,
+      163,
+      66,
+      114
+    ],
+    "day_visit_minutes": [
+      750,
+      390,
+      450,
+      210,
+      330
+    ],
+    "day_stops": [
+      4,
+      4,
+      4,
+      4,
+      4
+    ],
+    "violations": [
+      "Day 1 has 750 minutes of visits; the limit is 532."
+    ]
+  },
+  "llm": {
+    "plan": [
+      [
+        1,
+        9
+      ],
+      [
+        11,
+        4,
+        7,
+        6,
+        2,
+        15
+      ],
+      [
+        19,
+        13,
+        12,
+        14,
+        18,
+        5
+      ],
+      [
+        17,
+        3,
+        16
+      ],
+      [
+        10,
+        0,
+        8
+      ]
+    ],
+    "travel_minutes": 277,
+    "day_travel_minutes": [
+      50,
+      28,
+      97,
+      44,
+      58
+    ],
+    "day_visit_minutes": [
+      420,
+      480,
+      450,
+      300,
+      480
+    ],
+    "day_stops": [
+      2,
+      6,
+      6,
+      3,
+      3
+    ],
+    "violations": [],
+    "attempts": 2,
+    "failed_attempt_violations": [
+      [
+        "Day 5 has 720 minutes of visits; the limit is 532."
+      ]
+    ]
+  },
+  "aitinera": {
+    "plan": [
+      [
+        8,
+        0,
+        5
+      ],
+      [
+        14,
+        1
+      ],
+      [
+        10,
+        12,
+        18,
+        13,
+        19,
+        2,
+        15
+      ],
+      [
+        3,
+        16,
+        17
+      ],
+      [
+        9,
+        7,
+        4,
+        11,
+        6
+      ]
+    ],
+    "travel_minutes": 192,
+    "day_travel_minutes": [
+      41,
+      4,
+      79,
+      32,
+      36
+    ],
+    "day_visit_minutes": [
+      510,
+      360,
+      510,
+      300,
+      450
+    ],
+    "day_stops": [
+      3,
+      2,
+      7,
+      3,
+      5
+    ],
+    "violations": [],
+    "fell_back_to_naive": false
+  },
+  "aitinera_before_fallback": {
+    "plan": [
+      [
+        8,
+        0,
+        5
+      ],
+      [
+        14,
+        1
+      ],
+      [
+        10,
+        12,
+        18,
+        13,
+        19,
+        2,
+        15
+      ],
+      [
+        3,
+        16,
+        17
+      ],
+      [
+        9,
+        7,
+        4,
+        11,
+        6
+      ]
+    ],
+    "travel_minutes": 192,
+    "day_travel_minutes": [
+      41,
+      4,
+      79,
+      32,
+      36
+    ],
+    "day_visit_minutes": [
+      510,
+      360,
+      510,
+      300,
+      450
+    ],
+    "day_stops": [
+      3,
+      2,
+      7,
+      3,
+      5
+    ],
+    "violations": []
+  }
+}

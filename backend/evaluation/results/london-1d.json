@@ -1,0 +1,155 @@
+{
+  "query": "London",
+  "city": "London, UK",
+  "days": 1,
+  "run_at": "2026-10-19T19:28:36.646566+00:00",
+  "settings": {
+    "gemini_model": "gemini-3.8-flash",
+    "gemini_thinking_level": "low",
+    "attractions_per_day": 4,
+    "candidates_per_day": 6,
+    "max_stops_per_day": 8,
+    "balance_tolerance": 1.25
+  },
+  "cap_minutes": 675.0,
+  "attractions": [
+    {
+      "name": "Tower of London",
+      "visit_minutes": 180,
+      "neighborhood": "Tower Hill",
+      "lat": 51.508112399999995,
+      "lng": -0.0759493
+    },
+    {
+      "name": "British Museum",
+      "visit_minutes": 180,
+      "neighborhood": "Bloomsbury",
+      "lat": 51.5194133,
+      "lng": -0.1269566
+    },
+    {
+      "name": "Westminster Abbey",
+      "visit_minutes": 120,
+      "neighborhood": "Westminster",
+      "lat": 51.4993695,
+      "lng": -0.1272993
+    },
+    {
+      "name": "Tower Bridge",
+      "visit_minutes": 60,
+      "neighborhood": "Southwark",
+      "lat": 51.5054564,
+      "lng": -0.07535649999999999
+    }
+  ],
+  "matrix_elements": 12,
+  "times_s": {
+    "0,1": 2385.0,
+    "0,2": 1598.0,
+    "0,3": 477.0,
+    "1,0": 2549.0,
+    "1,2": 1684.0,
+    "1,3": 2689.0,
+    "2,0": 1634.0,
+    "2,1": 1696.0,
+    "2,3": 1795.0,
+    "3,0": 470.0,
+    "3,1": 2772.0,
+    "3,2": 1713.0
+  },
+  "timings": {
+    "suggest_s": 4.16903975000605,
+    "verify_s": 0.3635302921757102,
+    "partition_s": 1.291278749704361e-06,
+    "llm_plan_s": 5.617761165834963,
+    "routes_s": 1.360405667219311,
+    "order_s": 5.108397454023361e-05
+  },
+  "naive": {
+    "plan": [
+      [
+        0,
+        1,
+        2,
+        3
+      ]
+    ],
+    "travel_minutes": 98,
+    "day_travel_minutes": [
+      98
+    ],
+    "day_visit_minutes": [
+      540
+    ],
+    "day_stops": [
+      4
+    ],
+    "violations": []
+  },
+  "llm": {
+    "plan": [
+      [
+        1,
+        2,
+        0,
+        3
+      ]
+    ],
+    "travel_minutes": 63,
+    "day_travel_minutes": [
+      63
+    ],
+    "day_visit_minutes": [
+      540
+    ],
+    "day_stops": [
+      4
+    ],
+    "violations": [],
+    "attempts": 1,
+    "failed_attempt_violations": []
+  },
+  "aitinera": {
+    "plan": [
+      [
+        3,
+        0,
+        2,
+        1
+      ]
+    ],
+    "travel_minutes": 63,
+    "day_travel_minutes": [
+      63
+    ],
+    "day_visit_minutes": [
+      540
+    ],
+    "day_stops": [
+      4
+    ],
+    "violations": [],
+    "fell_back_to_naive": false
+  },
+  "aitinera_before_fallback": {
+    "plan": [
+      [
+        3,
+        0,
+        2,
+        1
+      ]
+    ],
+    "travel_minutes": 63,
+    "day_travel_minutes": [
+      63
+    ],
+    "day_visit_minutes": [
+      540
+    ],
+    "day_stops": [
+      4
+    ],
+    "violations": []
+  }
+}

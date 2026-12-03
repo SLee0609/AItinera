@@ -1,0 +1,493 @@
+{
+  "query": "Istanbul",
+  "city": "Istanbul, İstanbul, Türkiye",
+  "days": 5,
+  "run_at": "2026-10-20T06:33:43.831248+00:00",
+  "settings": {
+    "gemini_model": "gemini-3.8-flash",
+    "gemini_thinking_level": "low",
+    "attractions_per_day": 4,
+    "candidates_per_day": 6,
+    "max_stops_per_day": 8,
+    "balance_tolerance": 1.25
+  },
+  "cap_minutes": 431.25,
+  "attractions": [
+    {
+      "name": "Hagia Sophia",
+      "visit_minutes": 90,
+      "neighborhood": "Sultanahmet",
+      "lat": 41.008583,
+      "lng": 28.980175000000003
+    },
+    {
+      "name": "Topkapi Palace Museum",
+      "visit_minutes": 180,
+      "neighborhood": "Sultanahmet",
+      "lat": 41.0115195,
+      "lng": 28.983378899999995
+    },
+    {
+      "name": "Blue Mosque",
+      "visit_minutes": 60,
+      "neighborhood": "Sultanahmet",
+      "lat": 41.0054096,
+      "lng": 28.9768138
+    },
+    {
+      "name": "Basilica Cistern",
+      "visit_minutes": 45,
+      "neighborhood": "Sultanahmet",
+      "lat": 41.00838400000001,
+      "lng": 28.977877999999997
+    },
+    {
+      "name": "Grand Bazaar",
+      "visit_minutes": 120,
+      "neighborhood": "Beyazıt",
+      "lat": 41.0106848,
+      "lng": 28.968068100000004
+    },
+    {
+      "name": "Galata Tower",
+      "visit_minutes": 60,
+      "neighborhood": "Galata",
+      "lat": 41.025569,
+      "lng": 28.974128600000004
+    },
+    {
+      "name": "Süleymaniye Mosque",
+      "visit_minutes": 60,
+      "neighborhood": "Fatih",
+      "lat": 41.016047,
+      "lng": 28.9639711
+    },
+    {
+      "name": "Dolmabahçe Palace",
+      "visit_minutes": 120,
+      "neighborhood": "Beşiktaş",
+      "lat": 41.039164299999996,
+      "lng": 29.000459400000004
+    },
+    {
+      "name": "Spice Bazaar",
+      "visit_minutes": 60,
+      "neighborhood": "Eminönü",
+      "lat": 41.012712799999996,
+      "lng": 28.967406999999998
+    },
+    {
+      "name": "İstiklal Avenue",
+      "visit_minutes": 90,
+      "neighborhood": "Beyoğlu",
+      "lat": 41.0337874,
+      "lng": 28.9779527
+    },
+    {
+      "name": "Istanbul Archaeology Museums",
+      "visit_minutes": 120,
+      "neighborhood": "Sultanahmet",
+      "lat": 41.0116855,
+      "lng": 28.9813305
+    },
+    {
+      "name": "Chora Church",
+      "visit_minutes": 60,
+      "neighborhood": "Edirnekapı",
+      "lat": 41.031205,
+      "lng": 28.939188299999994
+    },
+    {
+      "name": "Galata Bridge",
+      "visit_minutes": 30,
+      "neighborhood": "Eminönü",
+      "lat": 41.02001550000001,
+      "lng": 28.9732201
+    },
+    {
+      "name": "Balat",
+      "visit_minutes": 120,
+      "neighborhood": "Fatih",
+      "lat": 41.0292106,
+      "lng": 28.9484978
+    },
+    {
+      "name": "Ortaköy Mosque",
+      "visit_minutes": 45,
+      "neighborhood": "Ortaköy",
+      "lat": 41.0475105,
+      "lng": 29.025813199999998
+    },
+    {
+      "name": "Gülhane Park",
+      "visit_minutes": 45,
+      "neighborhood": "Sultanahmet",
+      "lat": 41.0133079,
+      "lng": 28.981510099999998
+    },
+    {
+      "name": "Taksim Square",
+      "visit_minutes": 30,
+      "neighborhood": "Taksim",
+      "lat": 41.0370023,
+      "lng": 28.985091699999998
+    },
+    {
+      "name": "Kadikoy Market",
+      "visit_minutes": 90,
+      "neighborhood": "Kadıköy",
+      "lat": 40.9922341,
+      "lng": 29.031291899999996
+    },
+    {
+      "name": "Maiden's Tower",
+      "visit_minutes": 60,
+      "neighborhood": "Üsküdar",
+      "lat": 41.0211216,
+      "lng": 29.004110500000003
+    },
+    {
+      "name": "Büyükada",
+      "visit_minutes": 240,
+      "neighborhood": "Adalar",
+      "lat": 40.8560399,
+      "lng": 29.118709700000004
+    }
+  ],
+  "matrix_elements": 90,
+  "times_s": {
+    "0,1": 399.0,
+    "0,2": 423.0,
+    "0,3": 235.0,
+    "1,0": 369.0,
+    "1,2": 767.0,
+    "1,3": 579.0,
+    "1,10": 829.0,
+    "2,0": 432.0,
+    "2,1": 831.0,
+    "2,3": 364.0,
+    "3,0": 255.0,
+    "3,1": 654.0,
+    "3,2": 373.0,
+    "3,4": 715.0,
+    "4,5": 1755.0,
+    "4,6": 771.0,
+    "4,8": 214.0,
+    "4,11": 1670.0,
+    "4,13": 1605.0,
+    "5,6": 1368.0,
+    "5,9": 837.0,
+    "5,10": 1476.0,
+    "5,12": 815.0,
+    "5,15": 1392.0,
+    "5,16": 731.0,
+    "6,4": 765.0,
+    "6,7": 1517.0,
+    "6,8": 638.0,
+    "6,11": 1510.0,
+    "6,13": 1427.0,
+    "7,14": 914.0,
+    "7,17": 2954.0,
+    "7,18": 2029.0,
+    "8,4": 214.0,
+    "8,6": 655.0,
+    "8,9": 1555.0,
+    "8,11": 1650.0,
+    "8,12": 1386.0,
+    "8,13": 1653.0,
+    "9,5": 874.0,
+    "9,10": 1743.0,
+    "9,12": 1094.0,
+    "9,15": 1659.0,
+    "9,16": 277.0,
+    "10,5": 1536.0,
+    "10,9": 1922.0,
+    "10,11": 2170.0,
+    "10,12": 1036.0,
+    "10,15": 555.0,
+    "10,16": 2254.0,
+    "11,4": 1767.0,
+    "11,6": 1606.0,
+    "11,8": 1713.0,
+    "11,13": 1099.0,
+    "12,5": 964.0,
+    "12,9": 1147.0,
+    "12,10": 1126.0,
+    "12,13": 1112.0,
+    "12,15": 1042.0,
+    "12,16": 1054.0,
+    "13,4": 2023.0,
+    "13,6": 1600.0,
+    "13,8": 1896.0,
+    "13,11": 1142.0,
+    "13,14": 2061.0,
+    "14,7": 1082.0,
+    "14,15": 2188.0,
+    "14,17": 2487.0,
+    "14,18": 1665.0,
+    "15,1": 1002.0,
+    "15,5": 1475.0,
+    "15,9": 1861.0,
+    "15,10": 581.0,
+    "15,12": 975.0,
+    "15,16": 2193.0,
+    "16,5": 1007.0,
+    "16,7": 946.0,
+    "16,9": 601.0,
+    "16,10": 1720.0,
+    "16,12": 901.0,
+    "16,15": 1636.0,
+    "16,17": 3618.0,
+    "17,7": 2847.0,
+    "17,14": 3792.0,
+    "17,18": 1919.0,
+    "17,19": 5684.0,
+    "18,7": 2080.0,
+    "18,14": 2257.0,
+    "18,17": 1698.0,
+    "18,19": 6283.0
+  },
+  "timings": {
+    "suggest_s": 13.686456041876227,
+    "verify_s": 1.3038797499611974,
+    "partition_s": 0.11687591718509793,
+    "llm_plan_s": 14.867256000172347,
+    "routes_s": 0.7602352085523307,
+    "order_s": 0.0017414158210158348
+  },
+  "naive": {
+    "plan": [
+      [
+        0,
+        1,
+        2,
+        3
+      ],
+      [
+        4,
+        5,
+        6,
+        7
+      ],
+      [
+        8,
+        9,
+        10,
+        11
+      ],
+      [
+        12,
+        13,
+        14,
+        15
+      ],
+      [
+        16,
+        17,
+        18,
+        19
+      ]
+    ],
+    "travel_minutes": 480,
+    "day_travel_minutes": [
+      26,
+      77,
+      91,
+      89,
+      197
+    ],
+    "day_visit_minutes": [
+      375,
+      360,
+      330,
+      240,
+      420
+    ],
+    "day_stops": [
+      4,
+      4,
+      4,
+      4,
+      4
+    ],
+    "violations": []
+  },
+  "llm": {
+    "plan": [
+      [
+        15,
+        1,
+        10
+      ],
+      [
+        2,
+        0,
+        3,
+        4,
+        6
+      ],
+      [
+        8,
+        12,
+        5,
+        9,
+        16,
+        7
+      ],
+      [
+        11,
+        13,
+        14,
+        18
+      ],
+      [
+        17,
+        19
+      ]
+    ],
+    "travel_minutes": 316,
+    "day_travel_minutes": [
+      31,
+      36,
+      74,
+      80,
+      95
+    ],
+    "day_visit_minutes": [
+      345,
+      375,
+      390,
+      285,
+      330
+    ],
+    "day_stops": [
+      3,
+      5,
+      6,
+      4,
+      2
+    ],
+    "violations": [],
+    "attempts": 2,
+    "failed_attempt_violations": [
+      [
+        "Day 1 has 540 minutes of visits; the limit is 431."
+      ]
+    ]
+  },
+  "aitinera": {
+    "plan": [
+      [
+        1,
+        0,
+        3,
+        2
+      ],
+      [
+        4,
+        8,
+        6,
+        13,
+        11
+      ],
+      [
+        10,
+        15,
+        12,
+        5,
+        9,
+        16
+      ],
+      [
+        7,
+        14,
+        18,
+        17
+      ],
+      [
+        19
+      ]
+    ],
+    "travel_minutes": 205,
+    "day_travel_minutes": [
+      16,
+      58,
+      60,
+      71,
+      0
+    ],
+    "day_visit_minutes": [
+      375,
+      420,
+      375,
+      315,
+      240
+    ],
+    "day_stops": [
+      4,
+      5,
+      6,
+      4,
+      1
+    ],
+    "violations": [],
+    "fell_back_to_naive": false
+  },
+  "aitinera_before_fallback": {
+    "plan": [
+      [
+        1,
+        0,
+        3,
+        2
+      ],
+      [
+        4,
+        8,
+        6,
+        13,
+        11
+      ],
+      [
+        10,
+        15,
+        12,
+        5,
+        9,
+        16
+      ],
+      [
+        7,
+        14,
+        18,
+        17
+      ],
+      [
+        19
+      ]
+    ],
+    "travel_minutes": 205,
+    "day_travel_minutes": [
+      16,
+      58,
+      60,
+      71,
+      0
+    ],
+    "day_visit_minutes": [
+      375,
+      420,
+      375,
+      315,
+      240
+    ],
+    "day_stops": [
+      4,
+      5,
+      6,
+      4,
+      1
+    ],
+    "violations": []
+  }
+}

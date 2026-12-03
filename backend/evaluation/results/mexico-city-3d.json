@@ -1,0 +1,318 @@
+{
+  "query": "Mexico City",
+  "city": "Mexico City, CDMX, Mexico",
+  "days": 3,
+  "run_at": "2026-10-19T19:32:48.137246+00:00",
+  "settings": {
+    "gemini_model": "gemini-3.8-flash",
+    "gemini_thinking_level": "low",
+    "attractions_per_day": 4,
+    "candidates_per_day": 6,
+    "max_stops_per_day": 8,
+    "balance_tolerance": 1.25
+  },
+  "cap_minutes": 631.25,
+  "attractions": [
+    {
+      "name": "National Museum of Anthropology",
+      "visit_minutes": 240,
+      "neighborhood": "Bosque de Chapultepec",
+      "lat": 19.426003200000004,
+      "lng": -99.1862786
+    },
+    {
+      "name": "Teotihuacan",
+      "visit_minutes": 300,
+      "neighborhood": "San Juan Teotihuacán",
+      "lat": 19.4118431,
+      "lng": -99.1675515
+    },
+    {
+      "name": "Frida Kahlo Museum",
+      "visit_minutes": 90,
+      "neighborhood": "Coyoacán",
+      "lat": 19.3551806,
+      "lng": -99.1624636
+    },
+    {
+      "name": "Chapultepec Castle",
+      "visit_minutes": 150,
+      "neighborhood": "Bosque de Chapultepec",
+      "lat": 19.4204397,
+      "lng": -99.181935
+    },
+    {
+      "name": "Palacio de Bellas Artes",
+      "visit_minutes": 90,
+      "neighborhood": "Centro Histórico",
+      "lat": 19.4352,
+      "lng": -99.1412
+    },
+    {
+      "name": "Zócalo",
+      "visit_minutes": 45,
+      "neighborhood": "Centro Histórico",
+      "lat": 19.432641999999998,
+      "lng": -99.1333215
+    },
+    {
+      "name": "Templo Mayor Museum",
+      "visit_minutes": 120,
+      "neighborhood": "Centro Histórico",
+      "lat": 19.434603799999998,
+      "lng": -99.13188099999999
+    },
+    {
+      "name": "Metropolitan Cathedral",
+      "visit_minutes": 60,
+      "neighborhood": "Centro Histórico",
+      "lat": 19.4343942,
+      "lng": -99.13308239999999
+    },
+    {
+      "name": "Paseo de la Reforma",
+      "visit_minutes": 60,
+      "neighborhood": "Juárez",
+      "lat": 19.4259699,
+      "lng": -99.193699
+    },
+    {
+      "name": "Basílica de Santa María de Guadalupe",
+      "visit_minutes": 120,
+      "neighborhood": "Villa de Guadalupe",
+      "lat": 19.4847584,
+      "lng": -99.1178893
+    },
+    {
+      "name": "Museo Soumaya",
+      "visit_minutes": 120,
+      "neighborhood": "Polanco",
+      "lat": 19.4406926,
+      "lng": -99.2047001
+    },
+    {
+      "name": "Bosque de Chapultepec",
+      "visit_minutes": 120,
+      "neighborhood": "Bosque de Chapultepec",
+      "lat": 19.4194815,
+      "lng": -99.18945579999999
+    }
+  ],
+  "matrix_elements": 45,
+  "times_s": {
+    "0,1": 1354.0,
+    "0,8": 418.0,
+    "0,10": 1845.0,
+    "0,11": 1329.0,
+    "1,2": 2866.0,
+    "1,3": 2024.0,
+    "1,9": 2990.0,
+    "2,1": 2804.0,
+    "2,3": 3853.0,
+    "2,8": 2508.0,
+    "3,1": 1805.0,
+    "3,2": 3876.0,
+    "4,5": 397.0,
+    "4,6": 545.0,
+    "4,7": 458.0,
+    "4,9": 1695.0,
+    "5,4": 357.0,
+    "5,6": 358.0,
+    "5,7": 421.0,
+    "5,9": 1739.0,
+    "6,4": 420.0,
+    "6,5": 347.0,
+    "6,7": 325.0,
+    "6,9": 1802.0,
+    "7,4": 461.0,
+    "7,5": 410.0,
+    "7,6": 325.0,
+    "7,9": 1982.0,
+    "8,0": 435.0,
+    "8,4": 1397.0,
+    "8,9": 3222.0,
+    "8,10": 1167.0,
+    "8,11": 1160.0,
+    "9,4": 1618.0,
+    "9,5": 1702.0,
+    "9,6": 1850.0,
+    "9,7": 1763.0,
+    "9,10": 3398.0,
+    "10,0": 2134.0,
+    "10,8": 1427.0,
+    "10,11": 2459.0,
+    "11,0": 1336.0,
+    "11,3": 1660.0,
+    "11,8": 1226.0,
+    "11,10": 2265.0
+  },
+  "timings": {
+    "suggest_s": 9.547187374904752,
+    "verify_s": 1.2222904157824814,
+    "partition_s": 0.009093041997402906,
+    "llm_plan_s": 8.698632291983813,
+    "routes_s": 0.48892516596242785,
+    "order_s": 0.0003467090427875519
+  },
+  "naive": {
+    "plan": [
+      [
+        0,
+        1,
+        2,
+        3
+      ],
+      [
+        4,
+        5,
+        6,
+        7
+      ],
+      [
+        8,
+        9,
+        10,
+        11
+      ]
+    ],
+    "travel_minutes": 305,
+    "day_travel_minutes": [
+      135,
+      18,
+      152
+    ],
+    "day_visit_minutes": [
+      780,
+      315,
+      420
+    ],
+    "day_stops": [
+      4,
+      4,
+      4
+    ],
+    "violations": [
+      "Day 1 has 780 minutes of visits; the limit is 631."
+    ]
+  },
+  "llm": {
+    "plan": [
+      [
+        10,
+        0,
+        11,
+        3
+      ],
+      [
+        1,
+        9
+      ],
+      [
+        2,
+        8,
+        4,
+        7,
+        5,
+        6
+      ]
+    ],
+    "travel_minutes": 222,
+    "day_travel_minutes": [
+      86,
+      50,
+      86
+    ],
+    "day_visit_minutes": [
+      630,
+      420,
+      465
+    ],
+    "day_stops": [
+      4,
+      2,
+      6
+    ],
+    "violations": [],
+    "attempts": 1,
+    "failed_attempt_violations": []
+  },
+  "aitinera": {
+    "plan": [
+      [
+        11,
+        0,
+        8,
+        10
+      ],
+      [
+        3,
+        1,
+        2
+      ],
+      [
+        9,
+        4,
+        5,
+        6,
+        7
+      ]
+    ],
+    "travel_minutes": 171,
+    "day_travel_minutes": [
+      48,
+      78,
+      45
+    ],
+    "day_visit_minutes": [
+      540,
+      540,
+      435
+    ],
+    "day_stops": [
+      4,
+      3,
+      5
+    ],
+    "violations": [],
+    "fell_back_to_naive": false
+  },
+  "aitinera_before_fallback": {
+    "plan": [
+      [
+        11,
+        0,
+        8,
+        10
+      ],
+      [
+        3,
+        1,
+        2
+      ],
+      [
+        9,
+        4,
+        5,
+        6,
+        7
+      ]
+    ],
+    "travel_minutes": 171,
+    "day_travel_minutes": [
+      48,
+      78,
+      45
+    ],
+    "day_visit_minutes": [
+      540,
+      540,
+      435
+    ],
+    "day_stops": [
+      4,
+      3,
+      5
+    ],
+    "violations": []
+  }
+}

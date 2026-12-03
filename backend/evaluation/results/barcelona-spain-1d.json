@@ -1,0 +1,155 @@
+{
+  "query": "Barcelona, Spain",
+  "city": "Barcelona, Spain",
+  "days": 1,
+  "run_at": "2026-10-19T19:31:23.292752+00:00",
+  "settings": {
+    "gemini_model": "gemini-3.8-flash",
+    "gemini_thinking_level": "low",
+    "attractions_per_day": 4,
+    "candidates_per_day": 6,
+    "max_stops_per_day": 8,
+    "balance_tolerance": 1.25
+  },
+  "cap_minutes": 506.25,
+  "attractions": [
+    {
+      "name": "Basílica de la Sagrada Família",
+      "visit_minutes": 120,
+      "neighborhood": "Eixample",
+      "lat": 41.4036299,
+      "lng": 2.1743558
+    },
+    {
+      "name": "Park Güell",
+      "visit_minutes": 90,
+      "neighborhood": "Gràcia",
+      "lat": 41.4144948,
+      "lng": 2.1526945
+    },
+    {
+      "name": "Casa Batlló",
+      "visit_minutes": 75,
+      "neighborhood": "Eixample",
+      "lat": 41.3917,
+      "lng": 2.164918
+    },
+    {
+      "name": "Gothic Quarter",
+      "visit_minutes": 120,
+      "neighborhood": "Ciutat Vella",
+      "lat": 41.3819247,
+      "lng": 2.1773051999999997
+    }
+  ],
+  "matrix_elements": 12,
+  "times_s": {
+    "0,1": 1956.0,
+    "0,2": 866.0,
+    "0,3": 1063.0,
+    "1,0": 1824.0,
+    "1,2": 1441.0,
+    "1,3": 1992.0,
+    "2,0": 854.0,
+    "2,1": 1801.0,
+    "2,3": 763.0,
+    "3,0": 1071.0,
+    "3,1": 2042.0,
+    "3,2": 679.0
+  },
+  "timings": {
+    "suggest_s": 4.554030959028751,
+    "verify_s": 0.45140116661787033,
+    "partition_s": 2.040993422269821e-06,
+    "llm_plan_s": 4.601366708055139,
+    "routes_s": 0.7417146246880293,
+    "order_s": 2.312520518898964e-05
+  },
+  "naive": {
+    "plan": [
+      [
+        0,
+        1,
+        2,
+        3
+      ]
+    ],
+    "travel_minutes": 70,
+    "day_travel_minutes": [
+      70
+    ],
+    "day_visit_minutes": [
+      405
+    ],
+    "day_stops": [
+      4
+    ],
+    "violations": []
+  },
+  "llm": {
+    "plan": [
+      [
+        1,
+        0,
+        2,
+        3
+      ]
+    ],
+    "travel_minutes": 57,
+    "day_travel_minutes": [
+      57
+    ],
+    "day_visit_minutes": [
+      405
+    ],
+    "day_stops": [
+      4
+    ],
+    "violations": [],
+    "attempts": 1,
+    "failed_attempt_violations": []
+  },
+  "aitinera": {
+    "plan": [
+      [
+        1,
+        2,
+        3,
+        0
+      ]
+    ],
+    "travel_minutes": 55,
+    "day_travel_minutes": [
+      55
+    ],
+    "day_visit_minutes": [
+      405
+    ],
+    "day_stops": [
+      4
+    ],
+    "violations": [],
+    "fell_back_to_naive": false
+  },
+  "aitinera_before_fallback": {
+    "plan": [
+      [
+        1,
+        2,
+        3,
+        0
+      ]
+    ],
+    "travel_minutes": 55,
+    "day_travel_minutes": [
+      55
+    ],
+    "day_visit_minutes": [
+      405
+    ],
+    "day_stops": [
+      4
+    ],
+    "violations": []
+  }
+}

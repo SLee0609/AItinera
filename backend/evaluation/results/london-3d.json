@@ -1,0 +1,316 @@
+{
+  "query": "London",
+  "city": "London, UK",
+  "days": 3,
+  "run_at": "2026-10-19T19:29:00.460630+00:00",
+  "settings": {
+    "gemini_model": "gemini-3.8-flash",
+    "gemini_thinking_level": "low",
+    "attractions_per_day": 4,
+    "candidates_per_day": 6,
+    "max_stops_per_day": 8,
+    "balance_tolerance": 1.25
+  },
+  "cap_minutes": 650.0,
+  "attractions": [
+    {
+      "name": "Tower of London",
+      "visit_minutes": 180,
+      "neighborhood": "Tower Hill",
+      "lat": 51.508112399999995,
+      "lng": -0.0759493
+    },
+    {
+      "name": "British Museum",
+      "visit_minutes": 210,
+      "neighborhood": "Bloomsbury",
+      "lat": 51.5194133,
+      "lng": -0.1269566
+    },
+    {
+      "name": "Westminster Abbey",
+      "visit_minutes": 120,
+      "neighborhood": "Westminster",
+      "lat": 51.4993695,
+      "lng": -0.1272993
+    },
+    {
+      "name": "Palace of Westminster",
+      "visit_minutes": 60,
+      "neighborhood": "Westminster",
+      "lat": 51.4994794,
+      "lng": -0.1248092
+    },
+    {
+      "name": "Tower Bridge",
+      "visit_minutes": 75,
+      "neighborhood": "Tower Bridge",
+      "lat": 51.5054564,
+      "lng": -0.07535649999999999
+    },
+    {
+      "name": "Buckingham Palace",
+      "visit_minutes": 90,
+      "neighborhood": "Westminster",
+      "lat": 51.501363999999995,
+      "lng": -0.14189
+    },
+    {
+      "name": "St. Paul's Cathedral",
+      "visit_minutes": 120,
+      "neighborhood": "City of London",
+      "lat": 51.5138453,
+      "lng": -0.0983506
+    },
+    {
+      "name": "National Gallery",
+      "visit_minutes": 150,
+      "neighborhood": "Trafalgar Square",
+      "lat": 51.508928999999995,
+      "lng": -0.128299
+    },
+    {
+      "name": "Tate Modern",
+      "visit_minutes": 150,
+      "neighborhood": "Bankside",
+      "lat": 51.507595300000006,
+      "lng": -0.0993564
+    },
+    {
+      "name": "Natural History Museum",
+      "visit_minutes": 180,
+      "neighborhood": "South Kensington",
+      "lat": 51.496714999999995,
+      "lng": -0.17636720000000003
+    },
+    {
+      "name": "Victoria and Albert Museum",
+      "visit_minutes": 180,
+      "neighborhood": "South Kensington",
+      "lat": 51.4966392,
+      "lng": -0.17218
+    },
+    {
+      "name": "London Eye",
+      "visit_minutes": 45,
+      "neighborhood": "South Bank",
+      "lat": 51.5031864,
+      "lng": -0.11951919999999999
+    }
+  ],
+  "matrix_elements": 45,
+  "times_s": {
+    "0,1": 2385.0,
+    "0,4": 477.0,
+    "0,6": 1322.0,
+    "0,8": 1669.0,
+    "1,2": 1684.0,
+    "1,3": 1991.0,
+    "1,7": 1051.0,
+    "1,11": 1282.0,
+    "2,1": 1696.0,
+    "2,3": 503.0,
+    "2,7": 878.0,
+    "2,11": 799.0,
+    "3,1": 2094.0,
+    "3,2": 506.0,
+    "3,7": 1224.0,
+    "3,11": 1255.0,
+    "4,0": 470.0,
+    "4,5": 2083.0,
+    "4,6": 1558.0,
+    "4,8": 1273.0,
+    "5,6": 1688.0,
+    "5,7": 1338.0,
+    "5,9": 1418.0,
+    "5,10": 1373.0,
+    "6,0": 1299.0,
+    "6,4": 1460.0,
+    "6,7": 1328.0,
+    "6,8": 790.0,
+    "7,1": 864.0,
+    "7,2": 811.0,
+    "7,3": 1004.0,
+    "7,11": 887.0,
+    "8,0": 1174.0,
+    "8,4": 1210.0,
+    "8,6": 832.0,
+    "8,9": 1844.0,
+    "9,5": 1465.0,
+    "9,10": 303.0,
+    "10,5": 1406.0,
+    "10,9": 305.0,
+    "10,11": 1433.0,
+    "11,1": 1260.0,
+    "11,2": 592.0,
+    "11,3": 1085.0,
+    "11,7": 847.0
+  },
+  "timings": {
+    "suggest_s": 9.294814791996032,
+    "verify_s": 5.338083208072931,
+    "partition_s": 0.006327624898403883,
+    "llm_plan_s": 7.419115167111158,
+    "routes_s": 1.754406249616295,
+    "order_s": 9.65828076004982e-05
+  },
+  "naive": {
+    "plan": [
+      [
+        0,
+        1,
+        2,
+        3
+      ],
+      [
+        4,
+        5,
+        6,
+        7
+      ],
+      [
+        8,
+        9,
+        10,
+        11
+      ]
+    ],
+    "travel_minutes": 221,
+    "day_travel_minutes": [
+      76,
+      85,
+      60
+    ],
+    "day_visit_minutes": [
+      570,
+      435,
+      555
+    ],
+    "day_stops": [
+      4,
+      4,
+      4
+    ],
+    "violations": []
+  },
+  "llm": {
+    "plan": [
+      [
+        9,
+        10,
+        5,
+        7
+      ],
+      [
+        1,
+        11,
+        3,
+        2
+      ],
+      [
+        6,
+        8,
+        0,
+        4
+      ]
+    ],
+    "travel_minutes": 138,
+    "day_travel_minutes": [
+      50,
+      47,
+      41
+    ],
+    "day_visit_minutes": [
+      600,
+      435,
+      525
+    ],
+    "day_stops": [
+      4,
+      4,
+      4
+    ],
+    "violations": [],
+    "attempts": 1,
+    "failed_attempt_violations": []
+  },
+  "aitinera": {
+    "plan": [
+      [
+        6,
+        8,
+        0,
+        4
+      ],
+      [
+        3,
+        2,
+        11,
+        7,
+        1
+      ],
+      [
+        5,
+        10,
+        9
+      ]
+    ],
+    "travel_minutes": 118,
+    "day_travel_minutes": [
+      41,
+      49,
+      28
+    ],
+    "day_visit_minutes": [
+      525,
+      585,
+      450
+    ],
+    "day_stops": [
+      4,
+      5,
+      3
+    ],
+    "violations": [],
+    "fell_back_to_naive": false
+  },
+  "aitinera_before_fallback": {
+    "plan": [
+      [
+        6,
+        8,
+        0,
+        4
+      ],
+      [
+        3,
+        2,
+        11,
+        7,
+        1
+      ],
+      [
+        5,
+        10,
+        9
+      ]
+    ],
+    "travel_minutes": 118,
+    "day_travel_minutes": [
+      41,
+      49,
+      28
+    ],
+    "day_visit_minutes": [
+      525,
+      585,
+      450
+    ],
+    "day_stops": [
+      4,
+      5,
+      3
+    ],
+    "violations": []
+  }
+}

@@ -45,10 +45,11 @@ frontend/   React app: landing page, results list and map views, sign-in, saved 
 backend/    FastAPI app: /api/itinerary, /api/saved and the itinerary algorithm
   app/algorithm/   clustering, ordering, baseline (pure Python, no I/O)
   app/services/    Gemini, Places, Routes and Supabase clients
+  evaluation/      offline comparison against naive and LLM-only planners, with saved results
 supabase/   database migrations and Supabase project setup
 ```
 
-Each folder has its own README with setup details: [frontend/README.md](frontend/README.md), [backend/README.md](backend/README.md), [supabase/README.md](supabase/README.md).
+Each folder has its own README with setup details: [frontend/README.md](frontend/README.md), [backend/README.md](backend/README.md), [supabase/README.md](supabase/README.md), [backend/evaluation/README.md](backend/evaluation/README.md).
 
 ## Local development
 
@@ -95,7 +96,3 @@ Production keys are Sensitive Vercel variables. Development uses separate keys, 
 ## Deployment
 
 Both Vercel projects deploy automatically when `main` is pushed; other branches get preview deployments. Environment variables that start with `VITE_` are built into the frontend, so changing one requires a frontend redeploy.
-
-## Cost
-
-Each itinerary request costs roughly **$0.02 + $0.115 × days** at Google's first paid-tier prices, about $0.37 for a 3-day trip. Free monthly allowances cover around 200 three-day trips. Google Cloud quotas, a billing budget alert and a Vercel Firewall rate limit on `/api/itinerary` cap spending.

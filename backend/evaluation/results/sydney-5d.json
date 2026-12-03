@@ -1,0 +1,494 @@
+{
+  "query": "Sydney",
+  "city": "Sydney NSW, Australia",
+  "days": 5,
+  "run_at": "2026-10-19T19:34:52.010075+00:00",
+  "settings": {
+    "gemini_model": "gemini-3.8-flash",
+    "gemini_thinking_level": "low",
+    "attractions_per_day": 4,
+    "candidates_per_day": 6,
+    "max_stops_per_day": 8,
+    "balance_tolerance": 1.25
+  },
+  "cap_minutes": 521.25,
+  "attractions": [
+    {
+      "name": "Sydney Opera House",
+      "visit_minutes": 90,
+      "neighborhood": "Circular Quay",
+      "lat": -33.856784399999995,
+      "lng": 151.21529669999998
+    },
+    {
+      "name": "Sydney Harbour Bridge",
+      "visit_minutes": 60,
+      "neighborhood": "The Rocks",
+      "lat": -33.8524067,
+      "lng": 151.2104916
+    },
+    {
+      "name": "Bondi Beach",
+      "visit_minutes": 180,
+      "neighborhood": "Bondi",
+      "lat": -33.8914755,
+      "lng": 151.2766845
+    },
+    {
+      "name": "Royal Botanic Garden Sydney",
+      "visit_minutes": 120,
+      "neighborhood": "Sydney CBD",
+      "lat": -33.864185899999995,
+      "lng": 151.2165708
+    },
+    {
+      "name": "Taronga Zoo Sydney",
+      "visit_minutes": 240,
+      "neighborhood": "Mosman",
+      "lat": -33.8435473,
+      "lng": 151.2413418
+    },
+    {
+      "name": "Manly Beach",
+      "visit_minutes": 180,
+      "neighborhood": "Manly",
+      "lat": -33.7931501,
+      "lng": 151.2876488
+    },
+    {
+      "name": "Bondi to Coogee Coastal Walk",
+      "visit_minutes": 180,
+      "neighborhood": "Eastern Suburbs",
+      "lat": -33.9183926,
+      "lng": 151.2584756
+    },
+    {
+      "name": "Darling Harbour",
+      "visit_minutes": 120,
+      "neighborhood": "Darling Harbour",
+      "lat": -33.874880000000005,
+      "lng": 151.2009
+    },
+    {
+      "name": "Sydney Tower Eye",
+      "visit_minutes": 60,
+      "neighborhood": "Sydney CBD",
+      "lat": -33.8703155,
+      "lng": 151.2088801
+    },
+    {
+      "name": "Art Gallery of New South Wales",
+      "visit_minutes": 150,
+      "neighborhood": "The Domain",
+      "lat": -33.8688037,
+      "lng": 151.2174138
+    },
+    {
+      "name": "Queen Victoria Building (QVB)",
+      "visit_minutes": 60,
+      "neighborhood": "Sydney CBD",
+      "lat": -33.8717161,
+      "lng": 151.2067008
+    },
+    {
+      "name": "Mrs Macquarie's Chair",
+      "visit_minutes": 45,
+      "neighborhood": "The Domain",
+      "lat": -33.8596639,
+      "lng": 151.22257059999998
+    },
+    {
+      "name": "Australian Museum",
+      "visit_minutes": 120,
+      "neighborhood": "Darlinghurst",
+      "lat": -33.873917,
+      "lng": 151.212702
+    },
+    {
+      "name": "Museum of Contemporary Art Australia",
+      "visit_minutes": 90,
+      "neighborhood": "Circular Quay",
+      "lat": -33.859935799999995,
+      "lng": 151.2090295
+    },
+    {
+      "name": "St Mary's Cathedral",
+      "visit_minutes": 45,
+      "neighborhood": "Sydney CBD",
+      "lat": -33.8711905,
+      "lng": 151.2133254
+    },
+    {
+      "name": "Hyde Park",
+      "visit_minutes": 45,
+      "neighborhood": "Sydney CBD",
+      "lat": -33.8715202,
+      "lng": 151.21162429999998
+    },
+    {
+      "name": "Australian National Maritime Museum",
+      "visit_minutes": 120,
+      "neighborhood": "Pyrmont",
+      "lat": -33.8693567,
+      "lng": 151.19863279999998
+    },
+    {
+      "name": "Sydney Fish Market",
+      "visit_minutes": 75,
+      "neighborhood": "Pyrmont",
+      "lat": -33.8751173,
+      "lng": 151.18999200000002
+    },
+    {
+      "name": "The Gap",
+      "visit_minutes": 45,
+      "neighborhood": "Watsons Bay",
+      "lat": -33.843075,
+      "lng": 151.2843031
+    },
+    {
+      "name": "Barangaroo Reserve",
+      "visit_minutes": 60,
+      "neighborhood": "Barangaroo",
+      "lat": -33.857208,
+      "lng": 151.20120599999998
+    }
+  ],
+  "matrix_elements": 93,
+  "times_s": {
+    "0,1": 1924.0,
+    "0,3": 734.0,
+    "0,4": 2188.0,
+    "0,11": 1252.0,
+    "0,18": 2310.0,
+    "1,0": 1883.0,
+    "1,2": 4059.0,
+    "1,4": 3533.0,
+    "1,11": 2540.0,
+    "1,18": 3017.0,
+    "1,19": 1290.0,
+    "2,3": 3403.0,
+    "2,6": 2350.0,
+    "2,9": 3288.0,
+    "3,11": 752.0,
+    "3,12": 1004.0,
+    "3,13": 886.0,
+    "3,14": 977.0,
+    "3,15": 962.0,
+    "3,19": 1230.0,
+    "4,0": 1937.0,
+    "4,1": 2683.0,
+    "4,5": 3631.0,
+    "4,11": 2587.0,
+    "4,18": 4238.0,
+    "5,6": 5445.0,
+    "6,2": 2906.0,
+    "6,7": 3158.0,
+    "6,9": 3411.0,
+    "7,8": 815.0,
+    "7,10": 775.0,
+    "7,16": 560.0,
+    "7,17": 1213.0,
+    "8,7": 850.0,
+    "8,9": 758.0,
+    "8,10": 234.0,
+    "8,16": 965.0,
+    "8,17": 1441.0,
+    "9,2": 3244.0,
+    "9,6": 3502.0,
+    "9,10": 854.0,
+    "9,14": 468.0,
+    "10,7": 691.0,
+    "10,8": 225.0,
+    "10,11": 1041.0,
+    "10,16": 1166.0,
+    "10,17": 1296.0,
+    "11,0": 1246.0,
+    "11,1": 2628.0,
+    "11,4": 4318.0,
+    "11,18": 2991.0,
+    "12,3": 851.0,
+    "12,8": 460.0,
+    "12,13": 1257.0,
+    "12,14": 260.0,
+    "12,15": 274.0,
+    "12,19": 994.0,
+    "13,0": 903.0,
+    "13,3": 860.0,
+    "13,12": 821.0,
+    "13,14": 753.0,
+    "13,15": 713.0,
+    "13,19": 868.0,
+    "14,3": 858.0,
+    "14,12": 244.0,
+    "14,13": 784.0,
+    "14,15": 205.0,
+    "14,19": 1057.0,
+    "15,3": 889.0,
+    "15,12": 260.0,
+    "15,13": 703.0,
+    "15,14": 199.0,
+    "15,19": 990.0,
+    "16,7": 565.0,
+    "16,8": 1017.0,
+    "16,10": 910.0,
+    "16,17": 836.0,
+    "17,7": 1184.0,
+    "17,8": 1594.0,
+    "17,10": 1486.0,
+    "17,16": 877.0,
+    "17,18": 4797.0,
+    "18,0": 2243.0,
+    "18,1": 2989.0,
+    "18,2": 1252.0,
+    "18,4": 3801.0,
+    "18,11": 2893.0,
+    "18,19": 3515.0,
+    "19,3": 1305.0,
+    "19,12": 969.0,
+    "19,13": 808.0,
+    "19,14": 902.0,
+    "19,15": 989.0
+  },
+  "timings": {
+    "suggest_s": 14.405318667180836,
+    "verify_s": 1.7950515421107411,
+    "partition_s": 0.11804958432912827,
+    "llm_plan_s": 2.788707165978849,
+    "routes_s": 0.47701791720464826,
+    "order_s": 0.0006492920219898224
+  },
+  "naive": {
+    "plan": [
+      [
+        0,
+        1,
+        2,
+        3
+      ],
+      [
+        4,
+        5,
+        6,
+        7
+      ],
+      [
+        8,
+        9,
+        10,
+        11
+      ],
+      [
+        12,
+        13,
+        14,
+        15
+      ],
+      [
+        16,
+        17,
+        18,
+        19
+      ]
+    ],
+    "travel_minutes": 596,
+    "day_travel_minutes": [
+      157,
+      205,
+      44,
+      37,
+      153
+    ],
+    "day_visit_minutes": [
+      450,
+      720,
+      315,
+      300,
+      300
+    ],
+    "day_stops": [
+      4,
+      4,
+      4,
+      4,
+      4
+    ],
+    "violations": [
+      "Day 2 has 720 minutes of visits; the limit is 521."
+    ]
+  },
+  "llm": {
+    "plan": [
+      [
+        1,
+        19,
+        13,
+        0,
+        3,
+        11
+      ],
+      [
+        9,
+        14,
+        15,
+        12,
+        8,
+        10
+      ],
+      [
+        17,
+        16,
+        7
+      ],
+      [
+        4,
+        5
+      ],
+      [
+        18,
+        2,
+        6
+      ]
+    ],
+    "travel_minutes": 247,
+    "day_travel_minutes": [
+      75,
+      27,
+      24,
+      61,
+      60
+    ],
+    "day_visit_minutes": [
+      465,
+      480,
+      315,
+      420,
+      405
+    ],
+    "day_stops": [
+      6,
+      6,
+      3,
+      2,
+      3
+    ],
+    "violations": [],
+    "attempts": 1,
+    "failed_attempt_violations": []
+  },
+  "aitinera": {
+    "plan": [
+      [
+        4,
+        11,
+        0,
+        1,
+        18
+      ],
+      [
+        9,
+        2,
+        6
+      ],
+      [
+        19,
+        13,
+        15,
+        14,
+        12,
+        3
+      ],
+      [
+        5
+      ],
+      [
+        8,
+        10,
+        7,
+        16,
+        17
+      ]
+    ],
+    "travel_minutes": 324,
+    "day_travel_minutes": [
+      146,
+      93,
+      46,
+      0,
+      39
+    ],
+    "day_visit_minutes": [
+      480,
+      510,
+      480,
+      180,
+      435
+    ],
+    "day_stops": [
+      5,
+      3,
+      6,
+      1,
+      5
+    ],
+    "violations": [],
+    "fell_back_to_naive": false
+  },
+  "aitinera_before_fallback": {
+    "plan": [
+      [
+        4,
+        11,
+        0,
+        1,
+        18
+      ],
+      [
+        9,
+        2,
+        6
+      ],
+      [
+        19,
+        13,
+        15,
+        14,
+        12,
+        3
+      ],
+      [
+        5
+      ],
+      [
+        8,
+        10,
+        7,
+        16,
+        17
+      ]
+    ],
+    "travel_minutes": 324,
+    "day_travel_minutes": [
+      146,
+      93,
+      46,
+      0,
+      39
+    ],
+    "day_visit_minutes": [
+      480,
+      510,
+      480,
+      180,
+      435
+    ],
+    "day_stops": [
+      5,
+      3,
+      6,
+      1,
+      5
+    ],
+    "violations": []
+  }
+}
